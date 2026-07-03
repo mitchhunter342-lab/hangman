@@ -1,0 +1,9 @@
+# Python
+__pycache__/
+*.pyc
+
+# Logs
+*.log
+
+# Node (not used, but keep clean if ever added)
+node_modules/

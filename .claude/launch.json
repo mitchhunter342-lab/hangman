@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "hangman",
+      "runtimeExecutable": "C:\\Users\\mitch\\anaconda3\\python.exe",
+      "runtimeArgs": ["-m", "http.server", "8400", "--directory", "C:\\Users\\mitch\\Hangman"],
+      "port": 8400
+    }
+  ]
+}

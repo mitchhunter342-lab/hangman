@@ -1,0 +1,5714 @@
+[
+ {
+  "name": "Aaron Lennon",
+  "letters": "AARON LENNON",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Aaron_Lennon"
+ },
+ {
+  "name": "Aaron Ramsdale",
+  "letters": "AARON RAMSDALE",
+  "difficulty": "easy",
+  "position": "Goalkeeper",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Aaron_Ramsdale"
+ },
+ {
+  "name": "Aaron Ramsey",
+  "letters": "AARON RAMSEY",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "Wales",
+  "wikipedia": "https://en.wikipedia.org/wiki/Aaron_Ramsey"
+ },
+ {
+  "name": "Abdoulaye Doucouré",
+  "letters": "ABDOULAYE DOUCOURE",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "Mali",
+  "wikipedia": "https://en.wikipedia.org/wiki/Abdoulaye_Doucouré"
+ },
+ {
+  "name": "Abou Diaby",
+  "letters": "ABOU DIABY",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "France",
+  "wikipedia": "https://en.wikipedia.org/wiki/Abou_Diaby"
+ },
+ {
+  "name": "Adam Johnson",
+  "letters": "ADAM JOHNSON",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Adam_Johnson_(footballer)"
+ },
+ {
+  "name": "Adam Lallana",
+  "letters": "ADAM LALLANA",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Adam_Lallana"
+ },
+ {
+  "name": "Ademola Lookman",
+  "letters": "ADEMOLA LOOKMAN",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "Nigeria",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ademola_Lookman"
+ },
+ {
+  "name": "Adnan Januzaj",
+  "letters": "ADNAN JANUZAJ",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "Belgium",
+  "wikipedia": "https://en.wikipedia.org/wiki/Adnan_Januzaj"
+ },
+ {
+  "name": "Adrian Mutu",
+  "letters": "ADRIAN MUTU",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "Romania",
+  "wikipedia": "https://en.wikipedia.org/wiki/Adrian_Mutu"
+ },
+ {
+  "name": "Adrián",
+  "letters": "ADRIAN",
+  "difficulty": "hard",
+  "position": "Goalkeeper",
+  "nationality": "Spain",
+  "wikipedia": "https://en.wikipedia.org/wiki/Adrián_(footballer)"
+ },
+ {
+  "name": "Aiden McGeady",
+  "letters": "AIDEN MCGEADY",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Republic of Ireland",
+  "wikipedia": "https://en.wikipedia.org/wiki/Aiden_McGeady"
+ },
+ {
+  "name": "Ainsley Maitland-Niles",
+  "letters": "AINSLEY MAITLAND-NILES",
+  "difficulty": "hard",
+  "position": "Defender",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ainsley_Maitland-Niles"
+ },
+ {
+  "name": "Alan Hutton",
+  "letters": "ALAN HUTTON",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "Scotland",
+  "wikipedia": "https://en.wikipedia.org/wiki/Alan_Hutton"
+ },
+ {
+  "name": "Alan Shearer",
+  "letters": "ALAN SHEARER",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Alan_Shearer"
+ },
+ {
+  "name": "Alan Smith",
+  "letters": "ALAN SMITH",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Alan_Smith_(footballer,_born_1980)"
+ },
+ {
+  "name": "Alberto Aquilani",
+  "letters": "ALBERTO AQUILANI",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "Italy",
+  "wikipedia": "https://en.wikipedia.org/wiki/Alberto_Aquilani"
+ },
+ {
+  "name": "Aleksandar Mitrovic",
+  "letters": "ALEKSANDAR MITROVIC",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Serbia",
+  "wikipedia": "https://en.wikipedia.org/wiki/Aleksandar_Mitrovic"
+ },
+ {
+  "name": "Alex Bruce",
+  "letters": "ALEX BRUCE",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "Republic of Ireland",
+  "wikipedia": "https://en.wikipedia.org/wiki/Alex_Bruce_(footballer,_born_1984)"
+ },
+ {
+  "name": "Alex Iwobi",
+  "letters": "ALEX IWOBI",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "Nigeria",
+  "wikipedia": "https://en.wikipedia.org/wiki/Alex_Iwobi"
+ },
+ {
+  "name": "Alex Manninger",
+  "letters": "ALEX MANNINGER",
+  "difficulty": "hard",
+  "position": "Goalkeeper",
+  "nationality": "Austria",
+  "wikipedia": "https://en.wikipedia.org/wiki/Alex_Manninger"
+ },
+ {
+  "name": "Alexander Isak",
+  "letters": "ALEXANDER ISAK",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Sweden",
+  "wikipedia": "https://en.wikipedia.org/wiki/Alexander_Isak"
+ },
+ {
+  "name": "Alexandre Lacazette",
+  "letters": "ALEXANDRE LACAZETTE",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "France",
+  "wikipedia": "https://en.wikipedia.org/wiki/Alexandre_Lacazette"
+ },
+ {
+  "name": "Alexis Mac Allister",
+  "letters": "ALEXIS MAC ALLISTER",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "Argentina",
+  "wikipedia": "https://en.wikipedia.org/wiki/Alexis_Mac_Allister"
+ },
+ {
+  "name": "Alexis Sánchez",
+  "letters": "ALEXIS SANCHEZ",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Chile",
+  "wikipedia": "https://en.wikipedia.org/wiki/Alexis_Sánchez"
+ },
+ {
+  "name": "Alisson Becker",
+  "letters": "ALISSON BECKER",
+  "difficulty": "easy",
+  "position": "Goalkeeper",
+  "nationality": "Brazil",
+  "wikipedia": "https://en.wikipedia.org/wiki/Alisson_Becker"
+ },
+ {
+  "name": "Altay Bayındır",
+  "letters": "ALTAY BAYINDIR",
+  "difficulty": "hard",
+  "position": "Goalkeeper",
+  "nationality": "Turkey",
+  "wikipedia": "https://en.wikipedia.org/wiki/Altay_Bayındır"
+ },
+ {
+  "name": "Amad Diallo",
+  "letters": "AMAD DIALLO",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "Ivory Coast",
+  "wikipedia": "https://en.wikipedia.org/wiki/Amad_Diallo"
+ },
+ {
+  "name": "Amaury Bischoff",
+  "letters": "AMAURY BISCHOFF",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "France",
+  "wikipedia": "https://en.wikipedia.org/wiki/Amaury_Bischoff"
+ },
+ {
+  "name": "Andreas Christensen",
+  "letters": "ANDREAS CHRISTENSEN",
+  "difficulty": "hard",
+  "position": "Defender",
+  "nationality": "Denmark",
+  "wikipedia": "https://en.wikipedia.org/wiki/Andreas_Christensen"
+ },
+ {
+  "name": "Andrei Kanchelskis",
+  "letters": "ANDREI KANCHELSKIS",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "Soviet Union",
+  "wikipedia": "https://en.wikipedia.org/wiki/Andrei_Kanchelskis"
+ },
+ {
+  "name": "Andrew Johnson",
+  "letters": "ANDREW JOHNSON",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Andrew_Johnson_(footballer,_born_1981)"
+ },
+ {
+  "name": "Andrew Robertson",
+  "letters": "ANDREW ROBERTSON",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "Scotland",
+  "wikipedia": "https://en.wikipedia.org/wiki/Andrew_Robertson"
+ },
+ {
+  "name": "Andrey Arshavin",
+  "letters": "ANDREY ARSHAVIN",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "Russia",
+  "wikipedia": "https://en.wikipedia.org/wiki/Andrey_Arshavin"
+ },
+ {
+  "name": "Andrey Santos",
+  "letters": "ANDREY SANTOS",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "Brazil",
+  "wikipedia": "https://en.wikipedia.org/wiki/Andrey_Santos"
+ },
+ {
+  "name": "André Onana",
+  "letters": "ANDRE ONANA",
+  "difficulty": "hard",
+  "position": "Goalkeeper",
+  "nationality": "Cameroon",
+  "wikipedia": "https://en.wikipedia.org/wiki/André_Onana"
+ },
+ {
+  "name": "Andy Carroll",
+  "letters": "ANDY CARROLL",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Andy_Carroll"
+ },
+ {
+  "name": "Andy Cole",
+  "letters": "ANDY COLE",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Andy_Cole"
+ },
+ {
+  "name": "Andy Dow",
+  "letters": "ANDY DOW",
+  "difficulty": "hard",
+  "position": "Defender",
+  "nationality": "Scotland",
+  "wikipedia": "https://en.wikipedia.org/wiki/Andy_Dow"
+ },
+ {
+  "name": "Andy Linighan",
+  "letters": "ANDY LINIGHAN",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Andy_Linighan"
+ },
+ {
+  "name": "Andy Lonergan",
+  "letters": "ANDY LONERGAN",
+  "difficulty": "hard",
+  "position": "Goalkeeper",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Andy_Lonergan"
+ },
+ {
+  "name": "Andy Myers",
+  "letters": "ANDY MYERS",
+  "difficulty": "hard",
+  "position": "Defender",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Andy_Myers"
+ },
+ {
+  "name": "Anthony Gordon",
+  "letters": "ANTHONY GORDON",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Anthony_Gordon_(footballer)"
+ },
+ {
+  "name": "Anthony Grant",
+  "letters": "ANTHONY GRANT",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "Jamaica",
+  "wikipedia": "https://en.wikipedia.org/wiki/Anthony_Grant_(footballer,_born_1987)"
+ },
+ {
+  "name": "Anthony Le Tallec",
+  "letters": "ANTHONY LE TALLEC",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "France",
+  "wikipedia": "https://en.wikipedia.org/wiki/Anthony_Le_Tallec"
+ },
+ {
+  "name": "Anthony Martial",
+  "letters": "ANTHONY MARTIAL",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "France",
+  "wikipedia": "https://en.wikipedia.org/wiki/Anthony_Martial"
+ },
+ {
+  "name": "Antoine Semenyo",
+  "letters": "ANTOINE SEMENYO",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Ghana",
+  "wikipedia": "https://en.wikipedia.org/wiki/Antoine_Semenyo"
+ },
+ {
+  "name": "Antonee Robinson",
+  "letters": "ANTONEE ROBINSON",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Antonee_Robinson"
+ },
+ {
+  "name": "Antonio Barragán",
+  "letters": "ANTONIO BARRAGAN",
+  "difficulty": "hard",
+  "position": "Defender",
+  "nationality": "Galicia",
+  "wikipedia": "https://en.wikipedia.org/wiki/Antonio_Barragán"
+ },
+ {
+  "name": "Antonio Rüdiger",
+  "letters": "ANTONIO RUDIGER",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "Germany",
+  "wikipedia": "https://en.wikipedia.org/wiki/Antonio_Rüdiger"
+ },
+ {
+  "name": "Antonio Valencia",
+  "letters": "ANTONIO VALENCIA",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "Ecuador",
+  "wikipedia": "https://en.wikipedia.org/wiki/Antonio_Valencia"
+ },
+ {
+  "name": "Antony",
+  "letters": "ANTONY",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "Brazil",
+  "wikipedia": "https://en.wikipedia.org/wiki/Antony_(footballer,_born_2000)"
+ },
+ {
+  "name": "Armando Broja",
+  "letters": "ARMANDO BROJA",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "Albania",
+  "wikipedia": "https://en.wikipedia.org/wiki/Armando_Broja"
+ },
+ {
+  "name": "Arouna Koné",
+  "letters": "AROUNA KONE",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "Ivory Coast",
+  "wikipedia": "https://en.wikipedia.org/wiki/Arouna_Koné"
+ },
+ {
+  "name": "Arturo Lupoli",
+  "letters": "ARTURO LUPOLI",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "Italy",
+  "wikipedia": "https://en.wikipedia.org/wiki/Arturo_Lupoli"
+ },
+ {
+  "name": "Ashley Barnes",
+  "letters": "ASHLEY BARNES",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ashley_Barnes"
+ },
+ {
+  "name": "Ashley Cole",
+  "letters": "ASHLEY COLE",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ashley_Cole"
+ },
+ {
+  "name": "Ashley Ward",
+  "letters": "ASHLEY WARD",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ashley_Ward"
+ },
+ {
+  "name": "Ashley Young",
+  "letters": "ASHLEY YOUNG",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ashley_Young"
+ },
+ {
+  "name": "Aymeric Laporte",
+  "letters": "AYMERIC LAPORTE",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "Spain",
+  "wikipedia": "https://en.wikipedia.org/wiki/Aymeric_Laporte"
+ },
+ {
+  "name": "Ayoze Pérez",
+  "letters": "AYOZE PEREZ",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "Spain",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ayoze_Pérez"
+ },
+ {
+  "name": "Bacary Sagna",
+  "letters": "BACARY SAGNA",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "France",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bacary_Sagna"
+ },
+ {
+  "name": "Bebé",
+  "letters": "BEBE",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "Cape Verde",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bebé"
+ },
+ {
+  "name": "Ben Davies",
+  "letters": "BEN DAVIES",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "Wales",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ben_Davies_(footballer,_born_1993)"
+ },
+ {
+  "name": "Ben Gannon-Doak",
+  "letters": "BEN GANNON-DOAK",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "Scotland",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ben_Gannon-Doak"
+ },
+ {
+  "name": "Ben Mee",
+  "letters": "BEN MEE",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ben_Mee"
+ },
+ {
+  "name": "Ben Pearson",
+  "letters": "BEN PEARSON",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ben_Pearson_(footballer)"
+ },
+ {
+  "name": "Ben White",
+  "letters": "BEN WHITE",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ben_White_(footballer)"
+ },
+ {
+  "name": "Benik Afobe",
+  "letters": "BENIK AFOBE",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "DR Congo",
+  "wikipedia": "https://en.wikipedia.org/wiki/Benik_Afobe"
+ },
+ {
+  "name": "Benito Carbone",
+  "letters": "BENITO CARBONE",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "Italy",
+  "wikipedia": "https://en.wikipedia.org/wiki/Benito_Carbone"
+ },
+ {
+  "name": "Benjamin Mendy",
+  "letters": "BENJAMIN MENDY",
+  "difficulty": "hard",
+  "position": "Defender",
+  "nationality": "France",
+  "wikipedia": "https://en.wikipedia.org/wiki/Benjamin_Mendy"
+ },
+ {
+  "name": "Benni McCarthy",
+  "letters": "BENNI MCCARTHY",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "Kenya",
+  "wikipedia": "https://en.wikipedia.org/wiki/Benni_McCarthy"
+ },
+ {
+  "name": "Bernardo Corradi",
+  "letters": "BERNARDO CORRADI",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "Italy",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bernardo_Corradi"
+ },
+ {
+  "name": "Bernardo Silva",
+  "letters": "BERNARDO SILVA",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "Portugal",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bernardo_Silva"
+ },
+ {
+  "name": "Bersant Celina",
+  "letters": "BERSANT CELINA",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "Kosovo",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bersant_Celina"
+ },
+ {
+  "name": "Bjarne Goldbæk",
+  "letters": "BJARNE GOLDBAEK",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "Denmark",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bjarne_Goldbæk"
+ },
+ {
+  "name": "Bobby Zamora",
+  "letters": "BOBBY ZAMORA",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bobby_Zamora"
+ },
+ {
+  "name": "Brad Friedel",
+  "letters": "BRAD FRIEDEL",
+  "difficulty": "easy",
+  "position": "Goalkeeper",
+  "nationality": "United States",
+  "wikipedia": "https://en.wikipedia.org/wiki/Brad_Friedel"
+ },
+ {
+  "name": "Branislav Ivanović",
+  "letters": "BRANISLAV IVANOVIC",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "Serbia",
+  "wikipedia": "https://en.wikipedia.org/wiki/Branislav_Ivanović"
+ },
+ {
+  "name": "Brendan Galloway",
+  "letters": "BRENDAN GALLOWAY",
+  "difficulty": "hard",
+  "position": "Defender",
+  "nationality": "Zimbabwe",
+  "wikipedia": "https://en.wikipedia.org/wiki/Brendan_Galloway"
+ },
+ {
+  "name": "Brian Deane",
+  "letters": "BRIAN DEANE",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Brian_Deane"
+ },
+ {
+  "name": "Brian McBride",
+  "letters": "BRIAN MCBRIDE",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "U.S.",
+  "wikipedia": "https://en.wikipedia.org/wiki/Brian_McBride"
+ },
+ {
+  "name": "Brooke Norton-Cuffy",
+  "letters": "BROOKE NORTON-CUFFY",
+  "difficulty": "hard",
+  "position": "Defender",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Brooke_Norton-Cuffy"
+ },
+ {
+  "name": "Bruno Cheyrou",
+  "letters": "BRUNO CHEYROU",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "France",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bruno_Cheyrou"
+ },
+ {
+  "name": "Bruno Fernandes",
+  "letters": "BRUNO FERNANDES",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "Portugal",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bruno_Fernandes"
+ },
+ {
+  "name": "Bruno Guimarães",
+  "letters": "BRUNO GUIMARAES",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "Brazil",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bruno_Guimarães"
+ },
+ {
+  "name": "Bryan Mbeumo",
+  "letters": "BRYAN MBEUMO",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Cameroon",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bryan_Mbeumo"
+ },
+ {
+  "name": "Bukayo Saka",
+  "letters": "BUKAYO SAKA",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bukayo_Saka"
+ },
+ {
+  "name": "CJ Egan-Riley",
+  "letters": "CJ EGAN-RILEY",
+  "difficulty": "hard",
+  "position": "Defender",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/CJ_Egan-Riley"
+ },
+ {
+  "name": "Callum Doyle",
+  "letters": "CALLUM DOYLE",
+  "difficulty": "hard",
+  "position": "Defender",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Callum_Doyle"
+ },
+ {
+  "name": "Callum Wilson",
+  "letters": "CALLUM WILSON",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Callum_Wilson"
+ },
+ {
+  "name": "Calum Chambers",
+  "letters": "CALUM CHAMBERS",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Calum_Chambers"
+ },
+ {
+  "name": "Cameron Jerome",
+  "letters": "CAMERON JEROME",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Cameron_Jerome"
+ },
+ {
+  "name": "Carl Jenkinson",
+  "letters": "CARL JENKINSON",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Carl_Jenkinson"
+ },
+ {
+  "name": "Carlo Cudicini",
+  "letters": "CARLO CUDICINI",
+  "difficulty": "hard",
+  "position": "Goalkeeper",
+  "nationality": "Italy",
+  "wikipedia": "https://en.wikipedia.org/wiki/Carlo_Cudicini"
+ },
+ {
+  "name": "Carlo Nash",
+  "letters": "CARLO NASH",
+  "difficulty": "hard",
+  "position": "Goalkeeper",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Carlo_Nash"
+ },
+ {
+  "name": "Carlos Forbs",
+  "letters": "CARLOS FORBS",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "Portugal",
+  "wikipedia": "https://en.wikipedia.org/wiki/Carlos_Forbs"
+ },
+ {
+  "name": "Carlos Tevez",
+  "letters": "CARLOS TEVEZ",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Argentina",
+  "wikipedia": "https://en.wikipedia.org/wiki/Carlos_Tevez"
+ },
+ {
+  "name": "Carlton Cole",
+  "letters": "CARLTON COLE",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Carlton_Cole"
+ },
+ {
+  "name": "Carney Chukwuemeka",
+  "letters": "CARNEY CHUKWUEMEKA",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "Austria",
+  "wikipedia": "https://en.wikipedia.org/wiki/Carney_Chukwuemeka"
+ },
+ {
+  "name": "Cedric Evina",
+  "letters": "CEDRIC EVINA",
+  "difficulty": "hard",
+  "position": "Defender",
+  "nationality": "Cameroon",
+  "wikipedia": "https://en.wikipedia.org/wiki/Cedric_Evina"
+ },
+ {
+  "name": "Celestine Babayaro",
+  "letters": "CELESTINE BABAYARO",
+  "difficulty": "hard",
+  "position": "Defender",
+  "nationality": "Nigeria",
+  "wikipedia": "https://en.wikipedia.org/wiki/Celestine_Babayaro"
+ },
+ {
+  "name": "Cesc Fàbregas",
+  "letters": "CESC FABREGAS",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "Spain",
+  "wikipedia": "https://en.wikipedia.org/wiki/Cesc_Fàbregas"
+ },
+ {
+  "name": "Charlie Adam",
+  "letters": "CHARLIE ADAM",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "Scotland",
+  "wikipedia": "https://en.wikipedia.org/wiki/Charlie_Adam"
+ },
+ {
+  "name": "Charlie Austin",
+  "letters": "CHARLIE AUSTIN",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Charlie_Austin"
+ },
+ {
+  "name": "Charlie Colkett",
+  "letters": "CHARLIE COLKETT",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Charlie_Colkett"
+ },
+ {
+  "name": "Charlie Daniels",
+  "letters": "CHARLIE DANIELS",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Charlie_Daniels_(footballer)"
+ },
+ {
+  "name": "Chris Armstrong",
+  "letters": "CHRIS ARMSTRONG",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Chris_Armstrong_(footballer,_born_1971)"
+ },
+ {
+  "name": "Chris Coleman",
+  "letters": "CHRIS COLEMAN",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "Wales",
+  "wikipedia": "https://en.wikipedia.org/wiki/Chris_Coleman_(footballer)"
+ },
+ {
+  "name": "Chris Gunter",
+  "letters": "CHRIS GUNTER",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "Wales",
+  "wikipedia": "https://en.wikipedia.org/wiki/Chris_Gunter"
+ },
+ {
+  "name": "Chris Long",
+  "letters": "CHRIS LONG",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Chris_Long_(footballer)"
+ },
+ {
+  "name": "Chris Smalling",
+  "letters": "CHRIS SMALLING",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Chris_Smalling"
+ },
+ {
+  "name": "Chris Sutton",
+  "letters": "CHRIS SUTTON",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Chris_Sutton"
+ },
+ {
+  "name": "Chris Wood",
+  "letters": "CHRIS WOOD",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "New Zealand",
+  "wikipedia": "https://en.wikipedia.org/wiki/Chris_Wood_(footballer,_born_1991)"
+ },
+ {
+  "name": "Christian Benteke",
+  "letters": "CHRISTIAN BENTEKE",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Belgium",
+  "wikipedia": "https://en.wikipedia.org/wiki/Christian_Benteke"
+ },
+ {
+  "name": "Christian Eriksen",
+  "letters": "CHRISTIAN ERIKSEN",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "Denmark",
+  "wikipedia": "https://en.wikipedia.org/wiki/Christian_Eriksen"
+ },
+ {
+  "name": "Christian Nørgaard",
+  "letters": "CHRISTIAN NORGAARD",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "Denmark",
+  "wikipedia": "https://en.wikipedia.org/wiki/Christian_Nørgaard"
+ },
+ {
+  "name": "Christopher Nkunku",
+  "letters": "CHRISTOPHER NKUNKU",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "France",
+  "wikipedia": "https://en.wikipedia.org/wiki/Christopher_Nkunku"
+ },
+ {
+  "name": "Claudio Echeverri",
+  "letters": "CLAUDIO ECHEVERRI",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "Argentina",
+  "wikipedia": "https://en.wikipedia.org/wiki/Claudio_Echeverri"
+ },
+ {
+  "name": "Clint Dempsey",
+  "letters": "CLINT DEMPSEY",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "U.S.",
+  "wikipedia": "https://en.wikipedia.org/wiki/Clint_Dempsey"
+ },
+ {
+  "name": "Clive Allen",
+  "letters": "CLIVE ALLEN",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Clive_Allen"
+ },
+ {
+  "name": "Cody Gakpo",
+  "letters": "CODY GAKPO",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Netherlands",
+  "wikipedia": "https://en.wikipedia.org/wiki/Cody_Gakpo"
+ },
+ {
+  "name": "Cole Palmer",
+  "letters": "COLE PALMER",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Cole_Palmer"
+ },
+ {
+  "name": "Conor Bradley",
+  "letters": "CONOR BRADLEY",
+  "difficulty": "hard",
+  "position": "Defender",
+  "nationality": "Northern Ireland",
+  "wikipedia": "https://en.wikipedia.org/wiki/Conor_Bradley"
+ },
+ {
+  "name": "Conor Henderson",
+  "letters": "CONOR HENDERSON",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Conor_Henderson"
+ },
+ {
+  "name": "Costel Pantilimon",
+  "letters": "COSTEL PANTILIMON",
+  "difficulty": "hard",
+  "position": "Goalkeeper",
+  "nationality": "Romania",
+  "wikipedia": "https://en.wikipedia.org/wiki/Costel_Pantilimon"
+ },
+ {
+  "name": "Craig Bellamy",
+  "letters": "CRAIG BELLAMY",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Wales",
+  "wikipedia": "https://en.wikipedia.org/wiki/Craig_Bellamy"
+ },
+ {
+  "name": "Craig Gardner",
+  "letters": "CRAIG GARDNER",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Craig_Gardner"
+ },
+ {
+  "name": "Craig Rocastle",
+  "letters": "CRAIG ROCASTLE",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "Grenada",
+  "wikipedia": "https://en.wikipedia.org/wiki/Craig_Rocastle"
+ },
+ {
+  "name": "Cristhian Mosquera",
+  "letters": "CRISTHIAN MOSQUERA",
+  "difficulty": "hard",
+  "position": "Defender",
+  "nationality": "Spain",
+  "wikipedia": "https://en.wikipedia.org/wiki/Cristhian_Mosquera"
+ },
+ {
+  "name": "Cristiano Ronaldo",
+  "letters": "CRISTIANO RONALDO",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Portugal",
+  "wikipedia": "https://en.wikipedia.org/wiki/Cristiano_Ronaldo"
+ },
+ {
+  "name": "Curtis Jones",
+  "letters": "CURTIS JONES",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Curtis_Jones_(footballer,_born_2001)"
+ },
+ {
+  "name": "César Azpilicueta",
+  "letters": "CESAR AZPILICUETA",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "Spain",
+  "wikipedia": "https://en.wikipedia.org/wiki/César_Azpilicueta"
+ },
+ {
+  "name": "DaMarcus Beasley",
+  "letters": "DAMARCUS BEASLEY",
+  "difficulty": "hard",
+  "position": "Defender",
+  "nationality": "United States",
+  "wikipedia": "https://en.wikipedia.org/wiki/DaMarcus_Beasley"
+ },
+ {
+  "name": "Dalian Atkinson",
+  "letters": "DALIAN ATKINSON",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Dalian_Atkinson"
+ },
+ {
+  "name": "Damien Duff",
+  "letters": "DAMIEN DUFF",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Republic of Ireland",
+  "wikipedia": "https://en.wikipedia.org/wiki/Damien_Duff"
+ },
+ {
+  "name": "Dan Gore",
+  "letters": "DAN GORE",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Dan_Gore"
+ },
+ {
+  "name": "Dani Ceballos",
+  "letters": "DANI CEBALLOS",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "Spain",
+  "wikipedia": "https://en.wikipedia.org/wiki/Dani_Ceballos"
+ },
+ {
+  "name": "Daniel Ayala",
+  "letters": "DANIEL AYALA",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "Spain",
+  "wikipedia": "https://en.wikipedia.org/wiki/Daniel_Ayala"
+ },
+ {
+  "name": "Daniel Crowley",
+  "letters": "DANIEL CROWLEY",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Daniel_Crowley_(footballer)"
+ },
+ {
+  "name": "Daniel Nardiello",
+  "letters": "DANIEL NARDIELLO",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "Wales",
+  "wikipedia": "https://en.wikipedia.org/wiki/Daniel_Nardiello"
+ },
+ {
+  "name": "Daniel Phillips",
+  "letters": "DANIEL PHILLIPS",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "Trinidad and Tobago",
+  "wikipedia": "https://en.wikipedia.org/wiki/Daniel_Phillips_(footballer)"
+ },
+ {
+  "name": "Daniel Sturridge",
+  "letters": "DANIEL STURRIDGE",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Daniel_Sturridge"
+ },
+ {
+  "name": "Danny Allsopp",
+  "letters": "DANNY ALLSOPP",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "Australia",
+  "wikipedia": "https://en.wikipedia.org/wiki/Danny_Allsopp"
+ },
+ {
+  "name": "Danny Cadamarteri",
+  "letters": "DANNY CADAMARTERI",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Danny_Cadamarteri"
+ },
+ {
+  "name": "Danny Ings",
+  "letters": "DANNY INGS",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Danny_Ings"
+ },
+ {
+  "name": "Danny Murphy",
+  "letters": "DANNY MURPHY",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Danny_Murphy_(footballer,_born_1977)"
+ },
+ {
+  "name": "Danny Welbeck",
+  "letters": "DANNY WELBECK",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Danny_Welbeck"
+ },
+ {
+  "name": "Darius Vassell",
+  "letters": "DARIUS VASSELL",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Darius_Vassell"
+ },
+ {
+  "name": "Darren Anderton",
+  "letters": "DARREN ANDERTON",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Darren_Anderton"
+ },
+ {
+  "name": "Darren Bent",
+  "letters": "DARREN BENT",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Darren_Bent"
+ },
+ {
+  "name": "Darren Huckerby",
+  "letters": "DARREN HUCKERBY",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Darren_Huckerby"
+ },
+ {
+  "name": "Darren Pratley",
+  "letters": "DARREN PRATLEY",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Darren_Pratley"
+ },
+ {
+  "name": "Darron Gibson",
+  "letters": "DARRON GIBSON",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "Republic of Ireland",
+  "wikipedia": "https://en.wikipedia.org/wiki/Darron_Gibson"
+ },
+ {
+  "name": "David Ball",
+  "letters": "DAVID BALL",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/David_Ball_(footballer)"
+ },
+ {
+  "name": "David Beckham",
+  "letters": "DAVID BECKHAM",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/David_Beckham"
+ },
+ {
+  "name": "David Bentley",
+  "letters": "DAVID BENTLEY",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/David_Bentley"
+ },
+ {
+  "name": "David Carney",
+  "letters": "DAVID CARNEY",
+  "difficulty": "hard",
+  "position": "Defender",
+  "nationality": "Australia",
+  "wikipedia": "https://en.wikipedia.org/wiki/David_Carney"
+ },
+ {
+  "name": "David Dunn",
+  "letters": "DAVID DUNN",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/David_Dunn"
+ },
+ {
+  "name": "David Ginola",
+  "letters": "DAVID GINOLA",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "France",
+  "wikipedia": "https://en.wikipedia.org/wiki/David_Ginola"
+ },
+ {
+  "name": "David Hirst",
+  "letters": "DAVID HIRST",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/David_Hirst_(footballer)"
+ },
+ {
+  "name": "David James",
+  "letters": "DAVID JAMES",
+  "difficulty": "easy",
+  "position": "Goalkeeper",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/David_James_(footballer,_born_1970)"
+ },
+ {
+  "name": "David Ngog",
+  "letters": "DAVID NGOG",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "France",
+  "wikipedia": "https://en.wikipedia.org/wiki/David_Ngog"
+ },
+ {
+  "name": "David Nugent",
+  "letters": "DAVID NUGENT",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/David_Nugent"
+ },
+ {
+  "name": "David O'Leary",
+  "letters": "DAVID O'LEARY",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "Republic of Ireland",
+  "wikipedia": "https://en.wikipedia.org/wiki/David_O'Leary"
+ },
+ {
+  "name": "David Ospina",
+  "letters": "DAVID OSPINA",
+  "difficulty": "hard",
+  "position": "Goalkeeper",
+  "nationality": "Colombia",
+  "wikipedia": "https://en.wikipedia.org/wiki/David_Ospina"
+ },
+ {
+  "name": "David Seaman",
+  "letters": "DAVID SEAMAN",
+  "difficulty": "easy",
+  "position": "Goalkeeper",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/David_Seaman"
+ },
+ {
+  "name": "David Silva",
+  "letters": "DAVID SILVA",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "Spain",
+  "wikipedia": "https://en.wikipedia.org/wiki/David_Silva"
+ },
+ {
+  "name": "David Unsworth",
+  "letters": "DAVID UNSWORTH",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/David_Unsworth"
+ },
+ {
+  "name": "David de Gea",
+  "letters": "DAVID DE GEA",
+  "difficulty": "easy",
+  "position": "Goalkeeper",
+  "nationality": "Spain",
+  "wikipedia": "https://en.wikipedia.org/wiki/David_de_Gea"
+ },
+ {
+  "name": "Dean Holdsworth",
+  "letters": "DEAN HOLDSWORTH",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Dean_Holdsworth"
+ },
+ {
+  "name": "Dean Saunders",
+  "letters": "DEAN SAUNDERS",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Wales",
+  "wikipedia": "https://en.wikipedia.org/wiki/Dean_Saunders"
+ },
+ {
+  "name": "Dean Sturridge",
+  "letters": "DEAN STURRIDGE",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Dean_Sturridge"
+ },
+ {
+  "name": "Declan Rice",
+  "letters": "DECLAN RICE",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "Republic of Ireland",
+  "wikipedia": "https://en.wikipedia.org/wiki/Declan_Rice"
+ },
+ {
+  "name": "Dedryck Boyata",
+  "letters": "DEDRYCK BOYATA",
+  "difficulty": "hard",
+  "position": "Defender",
+  "nationality": "Belgium",
+  "wikipedia": "https://en.wikipedia.org/wiki/Dedryck_Boyata"
+ },
+ {
+  "name": "Dele Alli",
+  "letters": "DELE ALLI",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Dele_Alli"
+ },
+ {
+  "name": "Demba Ba",
+  "letters": "DEMBA BA",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Senegal",
+  "wikipedia": "https://en.wikipedia.org/wiki/Demba_Ba"
+ },
+ {
+  "name": "Dennis Bergkamp",
+  "letters": "DENNIS BERGKAMP",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "Netherlands",
+  "wikipedia": "https://en.wikipedia.org/wiki/Dennis_Bergkamp"
+ },
+ {
+  "name": "Dennis Wise",
+  "letters": "DENNIS WISE",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Dennis_Wise"
+ },
+ {
+  "name": "Didier Deschamps",
+  "letters": "DIDIER DESCHAMPS",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "France manager",
+  "wikipedia": "https://en.wikipedia.org/wiki/Didier_Deschamps"
+ },
+ {
+  "name": "Didier Drogba",
+  "letters": "DIDIER DROGBA",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Ivory Coast",
+  "wikipedia": "https://en.wikipedia.org/wiki/Didier_Drogba"
+ },
+ {
+  "name": "Diego Costa",
+  "letters": "DIEGO COSTA",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Spain",
+  "wikipedia": "https://en.wikipedia.org/wiki/Diego_Costa"
+ },
+ {
+  "name": "Dimitar Berbatov",
+  "letters": "DIMITAR BERBATOV",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Bulgaria",
+  "wikipedia": "https://en.wikipedia.org/wiki/Dimitar_Berbatov"
+ },
+ {
+  "name": "Diogo Jota",
+  "letters": "DIOGO JOTA",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Portugal",
+  "wikipedia": "https://en.wikipedia.org/wiki/Diogo_Jota"
+ },
+ {
+  "name": "Dion Conroy",
+  "letters": "DION CONROY",
+  "difficulty": "hard",
+  "position": "Defender",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Dion_Conroy"
+ },
+ {
+  "name": "Dion Dublin",
+  "letters": "DION DUBLIN",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Dion_Dublin"
+ },
+ {
+  "name": "Dirk Kuyt",
+  "letters": "DIRK KUYT",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "Netherlands",
+  "wikipedia": "https://en.wikipedia.org/wiki/Dirk_Kuyt"
+ },
+ {
+  "name": "Divin Mubama",
+  "letters": "DIVIN MUBAMA",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Divin_Mubama"
+ },
+ {
+  "name": "Divock Origi",
+  "letters": "DIVOCK ORIGI",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "Belgium",
+  "wikipedia": "https://en.wikipedia.org/wiki/Divock_Origi"
+ },
+ {
+  "name": "Djibril Cissé",
+  "letters": "DJIBRIL CISSE",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "France",
+  "wikipedia": "https://en.wikipedia.org/wiki/Djibril_Cissé"
+ },
+ {
+  "name": "Dominic Calvert-Lewin",
+  "letters": "DOMINIC CALVERT-LEWIN",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Dominic_Calvert-Lewin"
+ },
+ {
+  "name": "Dominic Matteo",
+  "letters": "DOMINIC MATTEO",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "Scotland",
+  "wikipedia": "https://en.wikipedia.org/wiki/Dominic_Matteo"
+ },
+ {
+  "name": "Dominic Solanke",
+  "letters": "DOMINIC SOLANKE",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Dominic_Solanke"
+ },
+ {
+  "name": "Don Hutchison",
+  "letters": "DON HUTCHISON",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "Scotland",
+  "wikipedia": "https://en.wikipedia.org/wiki/Don_Hutchison"
+ },
+ {
+  "name": "Duncan Ferguson",
+  "letters": "DUNCAN FERGUSON",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Scotland",
+  "wikipedia": "https://en.wikipedia.org/wiki/Duncan_Ferguson"
+ },
+ {
+  "name": "Dwight Yorke",
+  "letters": "DWIGHT YORKE",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Trinidad and Tobago",
+  "wikipedia": "https://en.wikipedia.org/wiki/Dwight_Yorke"
+ },
+ {
+  "name": "Dário Essugo",
+  "letters": "DARIO ESSUGO",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "Portugal",
+  "wikipedia": "https://en.wikipedia.org/wiki/Dário_Essugo"
+ },
+ {
+  "name": "Eberechi Eze",
+  "letters": "EBERECHI EZE",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Eberechi_Eze"
+ },
+ {
+  "name": "Eddie Nketiah",
+  "letters": "EDDIE NKETIAH",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Eddie_Nketiah"
+ },
+ {
+  "name": "Eden Hazard",
+  "letters": "EDEN HAZARD",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "Belgium",
+  "wikipedia": "https://en.wikipedia.org/wiki/Eden_Hazard"
+ },
+ {
+  "name": "Ederson Moraes",
+  "letters": "EDERSON MORAES",
+  "difficulty": "easy",
+  "position": "Goalkeeper",
+  "nationality": "Brazil",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ederson_Moraes"
+ },
+ {
+  "name": "Edin Džeko",
+  "letters": "EDIN DZEKO",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Bosnia and Herzegovina",
+  "wikipedia": "https://en.wikipedia.org/wiki/Edin_Džeko"
+ },
+ {
+  "name": "Edinson Cavani",
+  "letters": "EDINSON CAVANI",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "Uruguay",
+  "wikipedia": "https://en.wikipedia.org/wiki/Edinson_Cavani"
+ },
+ {
+  "name": "Edwin van der Sar",
+  "letters": "EDWIN VAN DER SAR",
+  "difficulty": "easy",
+  "position": "Goalkeeper",
+  "nationality": "Netherlands",
+  "wikipedia": "https://en.wikipedia.org/wiki/Edwin_van_der_Sar"
+ },
+ {
+  "name": "Efan Ekoku",
+  "letters": "EFAN EKOKU",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Nigeria",
+  "wikipedia": "https://en.wikipedia.org/wiki/Efan_Ekoku"
+ },
+ {
+  "name": "Egil Ostenstad",
+  "letters": "EGIL OSTENSTAD",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "Norway",
+  "wikipedia": "https://en.wikipedia.org/wiki/Egil_Ostenstad"
+ },
+ {
+  "name": "Eidur Gudjohnsen",
+  "letters": "EIDUR GUDJOHNSEN",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "Iceland",
+  "wikipedia": "https://en.wikipedia.org/wiki/Eidur_Gudjohnsen"
+ },
+ {
+  "name": "Eliaquim Mangala",
+  "letters": "ELIAQUIM MANGALA",
+  "difficulty": "hard",
+  "position": "Defender",
+  "nationality": "France",
+  "wikipedia": "https://en.wikipedia.org/wiki/Eliaquim_Mangala"
+ },
+ {
+  "name": "Elijah Dixon-Bonner",
+  "letters": "ELIJAH DIXON-BONNER",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Elijah_Dixon-Bonner"
+ },
+ {
+  "name": "Emerson Palmieri",
+  "letters": "EMERSON PALMIERI",
+  "difficulty": "hard",
+  "position": "Defender",
+  "nationality": "Italy",
+  "wikipedia": "https://en.wikipedia.org/wiki/Emerson_Palmieri"
+ },
+ {
+  "name": "Emile Heskey",
+  "letters": "EMILE HESKEY",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Emile_Heskey"
+ },
+ {
+  "name": "Emiliano Insúa",
+  "letters": "EMILIANO INSUA",
+  "difficulty": "hard",
+  "position": "Defender",
+  "nationality": "Argentina",
+  "wikipedia": "https://en.wikipedia.org/wiki/Emiliano_Insúa"
+ },
+ {
+  "name": "Emmanuel Adebayor",
+  "letters": "EMMANUEL ADEBAYOR",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Togo",
+  "wikipedia": "https://en.wikipedia.org/wiki/Emmanuel_Adebayor"
+ },
+ {
+  "name": "Emmanuel Eboué",
+  "letters": "EMMANUEL EBOUE",
+  "difficulty": "hard",
+  "position": "Defender",
+  "nationality": "Ivory Coast",
+  "wikipedia": "https://en.wikipedia.org/wiki/Emmanuel_Eboué"
+ },
+ {
+  "name": "Emmanuel Petit",
+  "letters": "EMMANUEL PETIT",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "France",
+  "wikipedia": "https://en.wikipedia.org/wiki/Emmanuel_Petit"
+ },
+ {
+  "name": "Emre Can",
+  "letters": "EMRE CAN",
+  "difficulty": "hard",
+  "position": "Defender",
+  "nationality": "Germany",
+  "wikipedia": "https://en.wikipedia.org/wiki/Emre_Can"
+ },
+ {
+  "name": "Eric Bailly",
+  "letters": "ERIC BAILLY",
+  "difficulty": "hard",
+  "position": "Defender",
+  "nationality": "Ivory Coast",
+  "wikipedia": "https://en.wikipedia.org/wiki/Eric_Bailly"
+ },
+ {
+  "name": "Eric Cantona",
+  "letters": "ERIC CANTONA",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "France",
+  "wikipedia": "https://en.wikipedia.org/wiki/Eric_Cantona"
+ },
+ {
+  "name": "Erling Haaland",
+  "letters": "ERLING HAALAND",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Norway",
+  "wikipedia": "https://en.wikipedia.org/wiki/Erling_Haaland"
+ },
+ {
+  "name": "Ethan Hamilton",
+  "letters": "ETHAN HAMILTON",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "Scotland",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ethan_Hamilton"
+ },
+ {
+  "name": "Ethan Laird",
+  "letters": "ETHAN LAIRD",
+  "difficulty": "hard",
+  "position": "Defender",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ethan_Laird"
+ },
+ {
+  "name": "Eyal Berkovic",
+  "letters": "EYAL BERKOVIC",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "Israel",
+  "wikipedia": "https://en.wikipedia.org/wiki/Eyal_Berkovic"
+ },
+ {
+  "name": "Fabian Delph",
+  "letters": "FABIAN DELPH",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Fabian_Delph"
+ },
+ {
+  "name": "Fabien Barthez",
+  "letters": "FABIEN BARTHEZ",
+  "difficulty": "hard",
+  "position": "Goalkeeper",
+  "nationality": "France",
+  "wikipedia": "https://en.wikipedia.org/wiki/Fabien_Barthez"
+ },
+ {
+  "name": "Fabio",
+  "letters": "FABIO",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "Brazil",
+  "wikipedia": "https://en.wikipedia.org/wiki/Fabio_(footballer,_born_1990)"
+ },
+ {
+  "name": "Fabio Borini",
+  "letters": "FABIO BORINI",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "Italy",
+  "wikipedia": "https://en.wikipedia.org/wiki/Fabio_Borini"
+ },
+ {
+  "name": "Fabrizio Ravanelli",
+  "letters": "FABRIZIO RAVANELLI",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Italy",
+  "wikipedia": "https://en.wikipedia.org/wiki/Fabrizio_Ravanelli"
+ },
+ {
+  "name": "Federico Macheda",
+  "letters": "FEDERICO MACHEDA",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "Italy",
+  "wikipedia": "https://en.wikipedia.org/wiki/Federico_Macheda"
+ },
+ {
+  "name": "Felipe Caicedo",
+  "letters": "FELIPE CAICEDO",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "Ecuador",
+  "wikipedia": "https://en.wikipedia.org/wiki/Felipe_Caicedo"
+ },
+ {
+  "name": "Fernando Torres",
+  "letters": "FERNANDO TORRES",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Spain",
+  "wikipedia": "https://en.wikipedia.org/wiki/Fernando_Torres"
+ },
+ {
+  "name": "Filip Lesniak",
+  "letters": "FILIP LESNIAK",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "Slovakia",
+  "wikipedia": "https://en.wikipedia.org/wiki/Filip_Lesniak"
+ },
+ {
+  "name": "Filipe Luís",
+  "letters": "FILIPE LUIS",
+  "difficulty": "hard",
+  "position": "Defender",
+  "nationality": "Brazil",
+  "wikipedia": "https://en.wikipedia.org/wiki/Filipe_Luís"
+ },
+ {
+  "name": "Finley Burns",
+  "letters": "FINLEY BURNS",
+  "difficulty": "hard",
+  "position": "Defender",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Finley_Burns"
+ },
+ {
+  "name": "Florent Malouda",
+  "letters": "FLORENT MALOUDA",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "France",
+  "wikipedia": "https://en.wikipedia.org/wiki/Florent_Malouda"
+ },
+ {
+  "name": "Francis Jeffers",
+  "letters": "FRANCIS JEFFERS",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Francis_Jeffers"
+ },
+ {
+  "name": "Franco Di Santo",
+  "letters": "FRANCO DI SANTO",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "Argentina",
+  "wikipedia": "https://en.wikipedia.org/wiki/Franco_Di_Santo"
+ },
+ {
+  "name": "Frank Lampard",
+  "letters": "FRANK LAMPARD",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Frank_Lampard"
+ },
+ {
+  "name": "Fred",
+  "letters": "FRED",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "Brazil",
+  "wikipedia": "https://en.wikipedia.org/wiki/Fred_(footballer,_born_1993)"
+ },
+ {
+  "name": "Freddie Ljungberg",
+  "letters": "FREDDIE LJUNGBERG",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Sweden",
+  "wikipedia": "https://en.wikipedia.org/wiki/Freddie_Ljungberg"
+ },
+ {
+  "name": "Frederic Kanoute",
+  "letters": "FREDERIC KANOUTE",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "Mali",
+  "wikipedia": "https://en.wikipedia.org/wiki/Frederic_Kanoute"
+ },
+ {
+  "name": "Fábio Carvalho",
+  "letters": "FABIO CARVALHO",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "Portugal",
+  "wikipedia": "https://en.wikipedia.org/wiki/Fábio_Carvalho_(footballer,_born_2002)"
+ },
+ {
+  "name": "Gabriel Agbonlahor",
+  "letters": "GABRIEL AGBONLAHOR",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Gabriel_Agbonlahor"
+ },
+ {
+  "name": "Gabriel Jesus",
+  "letters": "GABRIEL JESUS",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Brazil",
+  "wikipedia": "https://en.wikipedia.org/wiki/Gabriel_Jesus"
+ },
+ {
+  "name": "Gabriel Martinelli",
+  "letters": "GABRIEL MARTINELLI",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Brazil",
+  "wikipedia": "https://en.wikipedia.org/wiki/Gabriel_Martinelli"
+ },
+ {
+  "name": "Gareth Bale",
+  "letters": "GARETH BALE",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Wales",
+  "wikipedia": "https://en.wikipedia.org/wiki/Gareth_Bale"
+ },
+ {
+  "name": "Gareth Barry",
+  "letters": "GARETH BARRY",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Gareth_Barry"
+ },
+ {
+  "name": "Gareth Roberts",
+  "letters": "GARETH ROBERTS",
+  "difficulty": "hard",
+  "position": "Defender",
+  "nationality": "Wales",
+  "wikipedia": "https://en.wikipedia.org/wiki/Gareth_Roberts_(footballer)"
+ },
+ {
+  "name": "Gary Cahill",
+  "letters": "GARY CAHILL",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Gary_Cahill"
+ },
+ {
+  "name": "Gary Hooper",
+  "letters": "GARY HOOPER",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Gary_Hooper"
+ },
+ {
+  "name": "Gary McAllister",
+  "letters": "GARY MCALLISTER",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "Scotland",
+  "wikipedia": "https://en.wikipedia.org/wiki/Gary_McAllister"
+ },
+ {
+  "name": "Gary Megson",
+  "letters": "GARY MEGSON",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Gary_Megson"
+ },
+ {
+  "name": "Gary Neville",
+  "letters": "GARY NEVILLE",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Gary_Neville"
+ },
+ {
+  "name": "Gary Speed",
+  "letters": "GARY SPEED",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "Wales",
+  "wikipedia": "https://en.wikipedia.org/wiki/Gary_Speed"
+ },
+ {
+  "name": "Gavin Bazunu",
+  "letters": "GAVIN BAZUNU",
+  "difficulty": "hard",
+  "position": "Goalkeeper",
+  "nationality": "Republic of Ireland",
+  "wikipedia": "https://en.wikipedia.org/wiki/Gavin_Bazunu"
+ },
+ {
+  "name": "Gaël Clichy",
+  "letters": "GAEL CLICHY",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "France",
+  "wikipedia": "https://en.wikipedia.org/wiki/Gaël_Clichy"
+ },
+ {
+  "name": "George Dobson",
+  "letters": "GEORGE DOBSON",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/George_Dobson_(footballer,_born_1997)"
+ },
+ {
+  "name": "George Marsh",
+  "letters": "GEORGE MARSH",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/George_Marsh_(footballer,_born_1998)"
+ },
+ {
+  "name": "George Saville",
+  "letters": "GEORGE SAVILLE",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "Northern Ireland",
+  "wikipedia": "https://en.wikipedia.org/wiki/George_Saville"
+ },
+ {
+  "name": "Georgi Kinkladze",
+  "letters": "GEORGI KINKLADZE",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "Georgia",
+  "wikipedia": "https://en.wikipedia.org/wiki/Georgi_Kinkladze"
+ },
+ {
+  "name": "Gervinho",
+  "letters": "GERVINHO",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "Ivory Coast",
+  "wikipedia": "https://en.wikipedia.org/wiki/Gervinho"
+ },
+ {
+  "name": "Gheorghe Popescu",
+  "letters": "GHEORGHE POPESCU",
+  "difficulty": "hard",
+  "position": "Defender",
+  "nationality": "Romania",
+  "wikipedia": "https://en.wikipedia.org/wiki/Gheorghe_Popescu"
+ },
+ {
+  "name": "Gianfranco Zola",
+  "letters": "GIANFRANCO ZOLA",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "Italy",
+  "wikipedia": "https://en.wikipedia.org/wiki/Gianfranco_Zola"
+ },
+ {
+  "name": "Glenn Murray",
+  "letters": "GLENN MURRAY",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Glenn_Murray"
+ },
+ {
+  "name": "Graeme Le Saux",
+  "letters": "GRAEME LE SAUX",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Graeme_Le_Saux"
+ },
+ {
+  "name": "Graham Barrett",
+  "letters": "GRAHAM BARRETT",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "Republic of Ireland",
+  "wikipedia": "https://en.wikipedia.org/wiki/Graham_Barrett"
+ },
+ {
+  "name": "Graham Stuart",
+  "letters": "GRAHAM STUART",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Graham_Stuart_(footballer)"
+ },
+ {
+  "name": "Grant Brebner",
+  "letters": "GRANT BREBNER",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "Scotland",
+  "wikipedia": "https://en.wikipedia.org/wiki/Grant_Brebner"
+ },
+ {
+  "name": "Gus Poyet",
+  "letters": "GUS POYET",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "Uruguay",
+  "wikipedia": "https://en.wikipedia.org/wiki/Gus_Poyet"
+ },
+ {
+  "name": "Gylfi Sigurðsson",
+  "letters": "GYLFI SIGURDSSON",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "Iceland",
+  "wikipedia": "https://en.wikipedia.org/wiki/Gylfi_Sigurðsson"
+ },
+ {
+  "name": "Hal Robson-Kanu",
+  "letters": "HAL ROBSON-KANU",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Wales",
+  "wikipedia": "https://en.wikipedia.org/wiki/Hal_Robson-Kanu"
+ },
+ {
+  "name": "Hans Segers",
+  "letters": "HANS SEGERS",
+  "difficulty": "easy",
+  "position": "Goalkeeper",
+  "nationality": "Netherlands",
+  "wikipedia": "https://en.wikipedia.org/wiki/Hans_Segers"
+ },
+ {
+  "name": "Harry Kane",
+  "letters": "HARRY KANE",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Harry_Kane"
+ },
+ {
+  "name": "Harry Kewell",
+  "letters": "HARRY KEWELL",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "Australia",
+  "wikipedia": "https://en.wikipedia.org/wiki/Harry_Kewell"
+ },
+ {
+  "name": "Harry Maguire",
+  "letters": "HARRY MAGUIRE",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Harry_Maguire"
+ },
+ {
+  "name": "Harry Wilson",
+  "letters": "HARRY WILSON",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Wales",
+  "wikipedia": "https://en.wikipedia.org/wiki/Harry_Wilson_(footballer,_born_1997)"
+ },
+ {
+  "name": "Harvey Barnes",
+  "letters": "HARVEY BARNES",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Harvey_Barnes"
+ },
+ {
+  "name": "Henning Berg",
+  "letters": "HENNING BERG",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "Norway",
+  "wikipedia": "https://en.wikipedia.org/wiki/Henning_Berg"
+ },
+ {
+  "name": "Henri Camara",
+  "letters": "HENRI CAMARA",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "Senegal",
+  "wikipedia": "https://en.wikipedia.org/wiki/Henri_Camara"
+ },
+ {
+  "name": "Herbie Kane",
+  "letters": "HERBIE KANE",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Herbie_Kane"
+ },
+ {
+  "name": "Hernán Crespo",
+  "letters": "HERNAN CRESPO",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "Argentina",
+  "wikipedia": "https://en.wikipedia.org/wiki/Hernán_Crespo"
+ },
+ {
+  "name": "Hugo Lloris",
+  "letters": "HUGO LLORIS",
+  "difficulty": "easy",
+  "position": "Goalkeeper",
+  "nationality": "France",
+  "wikipedia": "https://en.wikipedia.org/wiki/Hugo_Lloris"
+ },
+ {
+  "name": "Hugo Rodallega",
+  "letters": "HUGO RODALLEGA",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Colombia",
+  "wikipedia": "https://en.wikipedia.org/wiki/Hugo_Rodallega"
+ },
+ {
+  "name": "Hámilton Ricard",
+  "letters": "HAMILTON RICARD",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "Colombia",
+  "wikipedia": "https://en.wikipedia.org/wiki/Hámilton_Ricard"
+ },
+ {
+  "name": "Iain Dowie",
+  "letters": "IAIN DOWIE",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Northern Ireland",
+  "wikipedia": "https://en.wikipedia.org/wiki/Iain_Dowie"
+ },
+ {
+  "name": "Ian Lawlor",
+  "letters": "IAN LAWLOR",
+  "difficulty": "hard",
+  "position": "Goalkeeper",
+  "nationality": "Ireland",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ian_Lawlor"
+ },
+ {
+  "name": "Ian Marshall",
+  "letters": "IAN MARSHALL",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ian_Marshall_(English_footballer)"
+ },
+ {
+  "name": "Ian Rush",
+  "letters": "IAN RUSH",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Wales",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ian_Rush"
+ },
+ {
+  "name": "Ian Taylor",
+  "letters": "IAN TAYLOR",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ian_Taylor_(footballer,_born_1968)"
+ },
+ {
+  "name": "Ian Wright",
+  "letters": "IAN WRIGHT",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ian_Wright"
+ },
+ {
+  "name": "Idrissa Gueye",
+  "letters": "IDRISSA GUEYE",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "Senegal",
+  "wikipedia": "https://en.wikipedia.org/wiki/Idrissa_Gueye"
+ },
+ {
+  "name": "Isaac Price",
+  "letters": "ISAAC PRICE",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "Northern Ireland",
+  "wikipedia": "https://en.wikipedia.org/wiki/Isaac_Price"
+ },
+ {
+  "name": "Isaiah Rankin",
+  "letters": "ISAIAH RANKIN",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Isaiah_Rankin"
+ },
+ {
+  "name": "Ivan Toney",
+  "letters": "IVAN TONEY",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ivan_Toney"
+ },
+ {
+  "name": "Jaap Stam",
+  "letters": "JAAP STAM",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "Netherlands",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jaap_Stam"
+ },
+ {
+  "name": "Jack Grealish",
+  "letters": "JACK GREALISH",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jack_Grealish"
+ },
+ {
+  "name": "Jack Harrison",
+  "letters": "JACK HARRISON",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jack_Harrison_(footballer,_born_1996)"
+ },
+ {
+  "name": "Jack Robinson",
+  "letters": "JACK ROBINSON",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jack_Robinson_(footballer,_born_1993)"
+ },
+ {
+  "name": "Jack Rodwell",
+  "letters": "JACK RODWELL",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jack_Rodwell"
+ },
+ {
+  "name": "Jadon Sancho",
+  "letters": "JADON SANCHO",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jadon_Sancho"
+ },
+ {
+  "name": "Jake Cain",
+  "letters": "JAKE CAIN",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jake_Cain"
+ },
+ {
+  "name": "Jamal Blackman",
+  "letters": "JAMAL BLACKMAN",
+  "difficulty": "hard",
+  "position": "Goalkeeper",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jamal_Blackman"
+ },
+ {
+  "name": "James Beattie",
+  "letters": "JAMES BEATTIE",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/James_Beattie_(footballer)"
+ },
+ {
+  "name": "James Chester",
+  "letters": "JAMES CHESTER",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "Wales",
+  "wikipedia": "https://en.wikipedia.org/wiki/James_Chester"
+ },
+ {
+  "name": "James Dunne",
+  "letters": "JAMES DUNNE",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/James_Dunne_(footballer,_born_1989)"
+ },
+ {
+  "name": "James Garner",
+  "letters": "JAMES GARNER",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/James_Garner_(footballer,_born_2001)"
+ },
+ {
+  "name": "James Maddison",
+  "letters": "JAMES MADDISON",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/James_Maddison"
+ },
+ {
+  "name": "James Milner",
+  "letters": "JAMES MILNER",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/James_Milner"
+ },
+ {
+  "name": "James Morrison",
+  "letters": "JAMES MORRISON",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "Scotland",
+  "wikipedia": "https://en.wikipedia.org/wiki/James_Morrison_(footballer)"
+ },
+ {
+  "name": "James Ward-Prowse",
+  "letters": "JAMES WARD-PROWSE",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/James_Ward-Prowse"
+ },
+ {
+  "name": "Jamie Carragher",
+  "letters": "JAMIE CARRAGHER",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jamie_Carragher"
+ },
+ {
+  "name": "Jamie O'Hara",
+  "letters": "JAMIE O'HARA",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jamie_O'Hara_(footballer)"
+ },
+ {
+  "name": "Jamie Redknapp",
+  "letters": "JAMIE REDKNAPP",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jamie_Redknapp"
+ },
+ {
+  "name": "Jamie Vardy",
+  "letters": "JAMIE VARDY",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jamie_Vardy"
+ },
+ {
+  "name": "Jan Paul van Hecke",
+  "letters": "JAN PAUL VAN HECKE",
+  "difficulty": "hard",
+  "position": "Defender",
+  "nationality": "Netherlands",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jan_Paul_van_Hecke"
+ },
+ {
+  "name": "Jarrod Bowen",
+  "letters": "JARROD BOWEN",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jarrod_Bowen"
+ },
+ {
+  "name": "Jason Euell",
+  "letters": "JASON EUELL",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "Jamaica",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jason_Euell"
+ },
+ {
+  "name": "Jason Koumas",
+  "letters": "JASON KOUMAS",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "Wales",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jason_Koumas"
+ },
+ {
+  "name": "Jason Roberts",
+  "letters": "JASON ROBERTS",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Grenada",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jason_Roberts_(footballer)"
+ },
+ {
+  "name": "Jason Wilcox",
+  "letters": "JASON WILCOX",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jason_Wilcox"
+ },
+ {
+  "name": "Javier Hernández",
+  "letters": "JAVIER HERNANDEZ",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Mexico",
+  "wikipedia": "https://en.wikipedia.org/wiki/Javier_Hernández"
+ },
+ {
+  "name": "Jay Dasilva",
+  "letters": "JAY DASILVA",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "Wales",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jay_Dasilva"
+ },
+ {
+  "name": "Jay Emmanuel-Thomas",
+  "letters": "JAY EMMANUEL-THOMAS",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jay_Emmanuel-Thomas"
+ },
+ {
+  "name": "Jay Rodriguez",
+  "letters": "JAY RODRIGUEZ",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jay_Rodriguez"
+ },
+ {
+  "name": "Jean-Philippe Mateta",
+  "letters": "JEAN-PHILIPPE MATETA",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "France",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jean-Philippe_Mateta"
+ },
+ {
+  "name": "Jens Lehmann",
+  "letters": "JENS LEHMANN",
+  "difficulty": "hard",
+  "position": "Goalkeeper",
+  "nationality": "Germany",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jens_Lehmann"
+ },
+ {
+  "name": "Jermain Defoe",
+  "letters": "JERMAIN DEFOE",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jermain_Defoe"
+ },
+ {
+  "name": "Jermaine Beckford",
+  "letters": "JERMAINE BECKFORD",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Jamaica",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jermaine_Beckford"
+ },
+ {
+  "name": "Jermaine Jenas",
+  "letters": "JERMAINE JENAS",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jermaine_Jenas"
+ },
+ {
+  "name": "Jerzy Dudek",
+  "letters": "JERZY DUDEK",
+  "difficulty": "hard",
+  "position": "Goalkeeper",
+  "nationality": "Poland",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jerzy_Dudek"
+ },
+ {
+  "name": "Jes Høgh",
+  "letters": "JES HOGH",
+  "difficulty": "hard",
+  "position": "Defender",
+  "nationality": "Denmark",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jes_Høgh"
+ },
+ {
+  "name": "Jesper Blomqvist",
+  "letters": "JESPER BLOMQVIST",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "Sweden",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jesper_Blomqvist"
+ },
+ {
+  "name": "Jesper Grønkjær",
+  "letters": "JESPER GRONKJAER",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "Denmark",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jesper_Grønkjær"
+ },
+ {
+  "name": "Jesse Lingard",
+  "letters": "JESSE LINGARD",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jesse_Lingard"
+ },
+ {
+  "name": "Jesús Navas",
+  "letters": "JESUS NAVAS",
+  "difficulty": "hard",
+  "position": "Defender",
+  "nationality": "Spain",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jesús_Navas"
+ },
+ {
+  "name": "Jimmy Dunne",
+  "letters": "JIMMY DUNNE",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "Republic of Ireland",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jimmy_Dunne_(footballer,_born_1997)"
+ },
+ {
+  "name": "Jimmy Floyd Hasselbaink",
+  "letters": "JIMMY FLOYD HASSELBAINK",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Netherlands",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jimmy_Floyd_Hasselbaink"
+ },
+ {
+  "name": "Jimmy Smith",
+  "letters": "JIMMY SMITH",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jimmy_Smith_(footballer,_born_1987)"
+ },
+ {
+  "name": "Joe Allen",
+  "letters": "JOE ALLEN",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "Wales",
+  "wikipedia": "https://en.wikipedia.org/wiki/Joe_Allen"
+ },
+ {
+  "name": "Joe Anderson",
+  "letters": "JOE ANDERSON",
+  "difficulty": "hard",
+  "position": "Defender",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Joe_Anderson_(footballer,_born_2001)"
+ },
+ {
+  "name": "Joe Cole",
+  "letters": "JOE COLE",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Joe_Cole"
+ },
+ {
+  "name": "Joe Hart",
+  "letters": "JOE HART",
+  "difficulty": "easy",
+  "position": "Goalkeeper",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Joe_Hart"
+ },
+ {
+  "name": "Joe Hodge",
+  "letters": "JOE HODGE",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "Republic of Ireland",
+  "wikipedia": "https://en.wikipedia.org/wiki/Joe_Hodge"
+ },
+ {
+  "name": "Joel Castro Pereira",
+  "letters": "JOEL CASTRO PEREIRA",
+  "difficulty": "hard",
+  "position": "Goalkeeper",
+  "nationality": "Switzerland",
+  "wikipedia": "https://en.wikipedia.org/wiki/Joel_Castro_Pereira"
+ },
+ {
+  "name": "Joel Ndala",
+  "letters": "JOEL NDALA",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Joel_Ndala"
+ },
+ {
+  "name": "John Barnes",
+  "letters": "JOHN BARNES",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/John_Barnes"
+ },
+ {
+  "name": "John Carew",
+  "letters": "JOHN CAREW",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "Norway",
+  "wikipedia": "https://en.wikipedia.org/wiki/John_Carew"
+ },
+ {
+  "name": "John Guidetti",
+  "letters": "JOHN GUIDETTI",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "Sweden",
+  "wikipedia": "https://en.wikipedia.org/wiki/John_Guidetti"
+ },
+ {
+  "name": "John Halls",
+  "letters": "JOHN HALLS",
+  "difficulty": "hard",
+  "position": "Defender",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/John_Halls"
+ },
+ {
+  "name": "John Hartson",
+  "letters": "JOHN HARTSON",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Wales",
+  "wikipedia": "https://en.wikipedia.org/wiki/John_Hartson"
+ },
+ {
+  "name": "John Heitinga",
+  "letters": "JOHN HEITINGA",
+  "difficulty": "hard",
+  "position": "Defender",
+  "nationality": "Netherlands",
+  "wikipedia": "https://en.wikipedia.org/wiki/John_Heitinga"
+ },
+ {
+  "name": "John Spencer",
+  "letters": "JOHN SPENCER",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "Scotland",
+  "wikipedia": "https://en.wikipedia.org/wiki/John_Spencer_(Scottish_footballer)"
+ },
+ {
+  "name": "John Terry",
+  "letters": "JOHN TERRY",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/John_Terry"
+ },
+ {
+  "name": "Jonathan Walters",
+  "letters": "JONATHAN WALTERS",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Republic of Ireland",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jonathan_Walters"
+ },
+ {
+  "name": "Jordan Archer",
+  "letters": "JORDAN ARCHER",
+  "difficulty": "hard",
+  "position": "Goalkeeper",
+  "nationality": "Scotland",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jordan_Archer"
+ },
+ {
+  "name": "Jordan Ayew",
+  "letters": "JORDAN AYEW",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Ghana",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jordan_Ayew"
+ },
+ {
+  "name": "Jordan Henderson",
+  "letters": "JORDAN HENDERSON",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jordan_Henderson"
+ },
+ {
+  "name": "Jordan Pickford",
+  "letters": "JORDAN PICKFORD",
+  "difficulty": "easy",
+  "position": "Goalkeeper",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jordan_Pickford"
+ },
+ {
+  "name": "Jose Baxter",
+  "letters": "JOSE BAXTER",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "Malaysia",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jose_Baxter"
+ },
+ {
+  "name": "Josh Dasilva",
+  "letters": "JOSH DASILVA",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Josh_Dasilva"
+ },
+ {
+  "name": "Josh Martin",
+  "letters": "JOSH MARTIN",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Josh_Martin_(footballer)"
+ },
+ {
+  "name": "Joshua King",
+  "letters": "JOSHUA KING",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Norway",
+  "wikipedia": "https://en.wikipedia.org/wiki/Joshua_King_(footballer,_born_1992)"
+ },
+ {
+  "name": "João Palhinha",
+  "letters": "JOAO PALHINHA",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "Portugal",
+  "wikipedia": "https://en.wikipedia.org/wiki/João_Palhinha"
+ },
+ {
+  "name": "João Pedro",
+  "letters": "JOAO PEDRO",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Brazil",
+  "wikipedia": "https://en.wikipedia.org/wiki/João_Pedro_(footballer,_born_2001)"
+ },
+ {
+  "name": "Joël Matip",
+  "letters": "JOEL MATIP",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "Cameroon",
+  "wikipedia": "https://en.wikipedia.org/wiki/Joël_Matip"
+ },
+ {
+  "name": "Juan Castillo",
+  "letters": "JUAN CASTILLO",
+  "difficulty": "hard",
+  "position": "Defender",
+  "nationality": "Dominican Republic",
+  "wikipedia": "https://en.wikipedia.org/wiki/Juan_Castillo_(footballer,_born_2000)"
+ },
+ {
+  "name": "Juan Foyth",
+  "letters": "JUAN FOYTH",
+  "difficulty": "hard",
+  "position": "Defender",
+  "nationality": "Argentina",
+  "wikipedia": "https://en.wikipedia.org/wiki/Juan_Foyth"
+ },
+ {
+  "name": "Juan Mata",
+  "letters": "JUAN MATA",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "Spain",
+  "wikipedia": "https://en.wikipedia.org/wiki/Juan_Mata"
+ },
+ {
+  "name": "Juan Pablo Ángel",
+  "letters": "JUAN PABLO ANGEL",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "Colombia",
+  "wikipedia": "https://en.wikipedia.org/wiki/Juan_Pablo_Ángel"
+ },
+ {
+  "name": "Julian Joachim",
+  "letters": "JULIAN JOACHIM",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Julian_Joachim"
+ },
+ {
+  "name": "Junichi Inamoto",
+  "letters": "JUNICHI INAMOTO",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "Japan",
+  "wikipedia": "https://en.wikipedia.org/wiki/Junichi_Inamoto"
+ },
+ {
+  "name": "Juninho Paulista",
+  "letters": "JUNINHO PAULISTA",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "Brazil",
+  "wikipedia": "https://en.wikipedia.org/wiki/Juninho_Paulista"
+ },
+ {
+  "name": "Jérémie Boga",
+  "letters": "JEREMIE BOGA",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "Ivory Coast",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jérémie_Boga"
+ },
+ {
+  "name": "Júlio Baptista",
+  "letters": "JULIO BAPTISTA",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "Brazil",
+  "wikipedia": "https://en.wikipedia.org/wiki/Júlio_Baptista"
+ },
+ {
+  "name": "Jürgen Klinsmann",
+  "letters": "JURGEN KLINSMANN",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "South Korea",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jürgen_Klinsmann"
+ },
+ {
+  "name": "Kai Havertz",
+  "letters": "KAI HAVERTZ",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "Germany",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kai_Havertz"
+ },
+ {
+  "name": "Kalidou Koulibaly",
+  "letters": "KALIDOU KOULIBALY",
+  "difficulty": "hard",
+  "position": "Defender",
+  "nationality": "Senegal",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kalidou_Koulibaly"
+ },
+ {
+  "name": "Kalvin Phillips",
+  "letters": "KALVIN PHILLIPS",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kalvin_Phillips"
+ },
+ {
+  "name": "Kamil Grabara",
+  "letters": "KAMIL GRABARA",
+  "difficulty": "hard",
+  "position": "Goalkeeper",
+  "nationality": "Poland",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kamil_Grabara"
+ },
+ {
+  "name": "Kasey Palmer",
+  "letters": "KASEY PALMER",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "Jamaica",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kasey_Palmer"
+ },
+ {
+  "name": "Kasper Schmeichel",
+  "letters": "KASPER SCHMEICHEL",
+  "difficulty": "easy",
+  "position": "Goalkeeper",
+  "nationality": "Denmark",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kasper_Schmeichel"
+ },
+ {
+  "name": "Kelechi Iheanacho",
+  "letters": "KELECHI IHEANACHO",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Nigeria",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kelechi_Iheanacho"
+ },
+ {
+  "name": "Kenedy",
+  "letters": "KENEDY",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "Brazil",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kenedy_(footballer)"
+ },
+ {
+  "name": "Kenwyne Jones",
+  "letters": "KENWYNE JONES",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Trinidad and Tobago",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kenwyne_Jones"
+ },
+ {
+  "name": "Kepa Arrizabalaga",
+  "letters": "KEPA ARRIZABALAGA",
+  "difficulty": "hard",
+  "position": "Goalkeeper",
+  "nationality": "Spain",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kepa_Arrizabalaga"
+ },
+ {
+  "name": "Kerrea Gilbert",
+  "letters": "KERREA GILBERT",
+  "difficulty": "hard",
+  "position": "Defender",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kerrea_Gilbert"
+ },
+ {
+  "name": "Kevin Campbell",
+  "letters": "KEVIN CAMPBELL",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kevin_Campbell_(footballer)"
+ },
+ {
+  "name": "Kevin Danso",
+  "letters": "KEVIN DANSO",
+  "difficulty": "hard",
+  "position": "Defender",
+  "nationality": "Austria",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kevin_Danso"
+ },
+ {
+  "name": "Kevin Davies",
+  "letters": "KEVIN DAVIES",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kevin_Davies"
+ },
+ {
+  "name": "Kevin De Bruyne",
+  "letters": "KEVIN DE BRUYNE",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "Belgium",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kevin_De_Bruyne"
+ },
+ {
+  "name": "Kevin Doyle",
+  "letters": "KEVIN DOYLE",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Republic of Ireland",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kevin_Doyle_(footballer)"
+ },
+ {
+  "name": "Kevin Gallacher",
+  "letters": "KEVIN GALLACHER",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Scotland",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kevin_Gallacher"
+ },
+ {
+  "name": "Kevin McLeod",
+  "letters": "KEVIN MCLEOD",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kevin_McLeod_(footballer,_born_1980)"
+ },
+ {
+  "name": "Kevin Mirallas",
+  "letters": "KEVIN MIRALLAS",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Belgium",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kevin_Mirallas"
+ },
+ {
+  "name": "Kevin Nolan",
+  "letters": "KEVIN NOLAN",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kevin_Nolan"
+ },
+ {
+  "name": "Kevin Phillips",
+  "letters": "KEVIN PHILLIPS",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kevin_Phillips_(footballer)"
+ },
+ {
+  "name": "Khalid Boulahrouz",
+  "letters": "KHALID BOULAHROUZ",
+  "difficulty": "hard",
+  "position": "Defender",
+  "nationality": "Netherlands",
+  "wikipedia": "https://en.wikipedia.org/wiki/Khalid_Boulahrouz"
+ },
+ {
+  "name": "Ki-Jana Hoever",
+  "letters": "KI-JANA HOEVER",
+  "difficulty": "hard",
+  "position": "Defender",
+  "nationality": "Netherlands",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ki-Jana_Hoever"
+ },
+ {
+  "name": "Kieran Gibbs",
+  "letters": "KIERAN GIBBS",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kieran_Gibbs"
+ },
+ {
+  "name": "Kobbie Mainoo",
+  "letters": "KOBBIE MAINOO",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kobbie_Mainoo"
+ },
+ {
+  "name": "Kolo Touré",
+  "letters": "KOLO TOURE",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "Ivory Coast",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kolo_Touré"
+ },
+ {
+  "name": "Konstantinos Mavropanos",
+  "letters": "KONSTANTINOS MAVROPANOS",
+  "difficulty": "hard",
+  "position": "Defender",
+  "nationality": "Greece",
+  "wikipedia": "https://en.wikipedia.org/wiki/Konstantinos_Mavropanos"
+ },
+ {
+  "name": "Kristoffer Peterson",
+  "letters": "KRISTOFFER PETERSON",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "Sweden",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kristoffer_Peterson"
+ },
+ {
+  "name": "Krystian Bielik",
+  "letters": "KRYSTIAN BIELIK",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "Poland",
+  "wikipedia": "https://en.wikipedia.org/wiki/Krystian_Bielik"
+ },
+ {
+  "name": "Kyle Naughton",
+  "letters": "KYLE NAUGHTON",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kyle_Naughton"
+ },
+ {
+  "name": "Kyle Walker",
+  "letters": "KYLE WALKER",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kyle_Walker"
+ },
+ {
+  "name": "Landon Donovan",
+  "letters": "LANDON DONOVAN",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "U.S.",
+  "wikipedia": "https://en.wikipedia.org/wiki/Landon_Donovan"
+ },
+ {
+  "name": "Lassana Diarra",
+  "letters": "LASSANA DIARRA",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "France",
+  "wikipedia": "https://en.wikipedia.org/wiki/Lassana_Diarra"
+ },
+ {
+  "name": "Leandro Trossard",
+  "letters": "LEANDRO TROSSARD",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Belgium",
+  "wikipedia": "https://en.wikipedia.org/wiki/Leandro_Trossard"
+ },
+ {
+  "name": "Ledley King",
+  "letters": "LEDLEY KING",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ledley_King"
+ },
+ {
+  "name": "Lee Bowyer",
+  "letters": "LEE BOWYER",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Lee_Bowyer"
+ },
+ {
+  "name": "Lee Peltier",
+  "letters": "LEE PELTIER",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Lee_Peltier"
+ },
+ {
+  "name": "Leighton Baines",
+  "letters": "LEIGHTON BAINES",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Leighton_Baines"
+ },
+ {
+  "name": "Leon Britton",
+  "letters": "LEON BRITTON",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Leon_Britton"
+ },
+ {
+  "name": "Leon Knight",
+  "letters": "LEON KNIGHT",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Leon_Knight"
+ },
+ {
+  "name": "Leon Osman",
+  "letters": "LEON OSMAN",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Leon_Osman"
+ },
+ {
+  "name": "Les Ferdinand",
+  "letters": "LES FERDINAND",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Les_Ferdinand"
+ },
+ {
+  "name": "Lewis Baker",
+  "letters": "LEWIS BAKER",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Lewis_Baker_(footballer)"
+ },
+ {
+  "name": "Lewis Dobbin",
+  "letters": "LEWIS DOBBIN",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Lewis_Dobbin"
+ },
+ {
+  "name": "Lewis Holtby",
+  "letters": "LEWIS HOLTBY",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "Germany",
+  "wikipedia": "https://en.wikipedia.org/wiki/Lewis_Holtby"
+ },
+ {
+  "name": "Li Tie",
+  "letters": "LI TIE",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "China",
+  "wikipedia": "https://en.wikipedia.org/wiki/Li_Tie"
+ },
+ {
+  "name": "Liam Bridcutt",
+  "letters": "LIAM BRIDCUTT",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "Scotland",
+  "wikipedia": "https://en.wikipedia.org/wiki/Liam_Bridcutt"
+ },
+ {
+  "name": "Liam Millar",
+  "letters": "LIAM MILLAR",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "Canada",
+  "wikipedia": "https://en.wikipedia.org/wiki/Liam_Millar"
+ },
+ {
+  "name": "Lisandro Martínez",
+  "letters": "LISANDRO MARTINEZ",
+  "difficulty": "hard",
+  "position": "Defender",
+  "nationality": "Argentina",
+  "wikipedia": "https://en.wikipedia.org/wiki/Lisandro_Martínez"
+ },
+ {
+  "name": "Lloyd Jones",
+  "letters": "LLOYD JONES",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Lloyd_Jones_(English_footballer)"
+ },
+ {
+  "name": "Loris Karius",
+  "letters": "LORIS KARIUS",
+  "difficulty": "hard",
+  "position": "Goalkeeper",
+  "nationality": "Germany",
+  "wikipedia": "https://en.wikipedia.org/wiki/Loris_Karius"
+ },
+ {
+  "name": "Louis Saha",
+  "letters": "LOUIS SAHA",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "France",
+  "wikipedia": "https://en.wikipedia.org/wiki/Louis_Saha"
+ },
+ {
+  "name": "Loïc Rémy",
+  "letters": "LOIC REMY",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "France",
+  "wikipedia": "https://en.wikipedia.org/wiki/Loïc_Rémy"
+ },
+ {
+  "name": "Lucas Leiva",
+  "letters": "LUCAS LEIVA",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "Brazil",
+  "wikipedia": "https://en.wikipedia.org/wiki/Lucas_Leiva"
+ },
+ {
+  "name": "Lucas Moura",
+  "letters": "LUCAS MOURA",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "Brazil",
+  "wikipedia": "https://en.wikipedia.org/wiki/Lucas_Moura"
+ },
+ {
+  "name": "Lucas Neill",
+  "letters": "LUCAS NEILL",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "Australia",
+  "wikipedia": "https://en.wikipedia.org/wiki/Lucas_Neill"
+ },
+ {
+  "name": "Luis Díaz",
+  "letters": "LUIS DIAZ",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "Colombia",
+  "wikipedia": "https://en.wikipedia.org/wiki/Luis_Díaz_(footballer,_born_1997)"
+ },
+ {
+  "name": "Luis García",
+  "letters": "LUIS GARCIA",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "Spain",
+  "wikipedia": "https://en.wikipedia.org/wiki/Luis_García_(footballer,_born_1978)"
+ },
+ {
+  "name": "Luis Suárez",
+  "letters": "LUIS SUAREZ",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Uruguay",
+  "wikipedia": "https://en.wikipedia.org/wiki/Luis_Suárez"
+ },
+ {
+  "name": "Luka Modrić",
+  "letters": "LUKA MODRIC",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "Croatia",
+  "wikipedia": "https://en.wikipedia.org/wiki/Luka_Modrić"
+ },
+ {
+  "name": "Lukas Jutkiewicz",
+  "letters": "LUKAS JUTKIEWICZ",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Lukas_Jutkiewicz"
+ },
+ {
+  "name": "Luke Amos",
+  "letters": "LUKE AMOS",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Luke_Amos"
+ },
+ {
+  "name": "Luke Ayling",
+  "letters": "LUKE AYLING",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Luke_Ayling"
+ },
+ {
+  "name": "Luke Bolton",
+  "letters": "LUKE BOLTON",
+  "difficulty": "hard",
+  "position": "Defender",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Luke_Bolton"
+ },
+ {
+  "name": "Luke Chadwick",
+  "letters": "LUKE CHADWICK",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Luke_Chadwick"
+ },
+ {
+  "name": "Luke Daniels",
+  "letters": "LUKE DANIELS",
+  "difficulty": "hard",
+  "position": "Goalkeeper",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Luke_Daniels"
+ },
+ {
+  "name": "Luke Hendrie",
+  "letters": "LUKE HENDRIE",
+  "difficulty": "hard",
+  "position": "Defender",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Luke_Hendrie"
+ },
+ {
+  "name": "Luís Boa Morte",
+  "letters": "LUIS BOA MORTE",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "Portugal",
+  "wikipedia": "https://en.wikipedia.org/wiki/Luís_Boa_Morte"
+ },
+ {
+  "name": "Malcolm Christie",
+  "letters": "MALCOLM CHRISTIE",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Malcolm_Christie"
+ },
+ {
+  "name": "Mamadou Sakho",
+  "letters": "MAMADOU SAKHO",
+  "difficulty": "hard",
+  "position": "Defender",
+  "nationality": "France",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mamadou_Sakho"
+ },
+ {
+  "name": "Mamadou Sarr",
+  "letters": "MAMADOU SARR",
+  "difficulty": "hard",
+  "position": "Defender",
+  "nationality": "Senegal",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mamadou_Sarr"
+ },
+ {
+  "name": "Manuel Akanji",
+  "letters": "MANUEL AKANJI",
+  "difficulty": "hard",
+  "position": "Defender",
+  "nationality": "Switzerland",
+  "wikipedia": "https://en.wikipedia.org/wiki/Manuel_Akanji"
+ },
+ {
+  "name": "Marc Overmars",
+  "letters": "MARC OVERMARS",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Netherlands",
+  "wikipedia": "https://en.wikipedia.org/wiki/Marc_Overmars"
+ },
+ {
+  "name": "Marcel Desailly",
+  "letters": "MARCEL DESAILLY",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "France",
+  "wikipedia": "https://en.wikipedia.org/wiki/Marcel_Desailly"
+ },
+ {
+  "name": "Marcos Alonso",
+  "letters": "MARCOS ALONSO",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "Spain",
+  "wikipedia": "https://en.wikipedia.org/wiki/Marcos_Alonso_(footballer,_born_1990)"
+ },
+ {
+  "name": "Marcus Bent",
+  "letters": "MARCUS BENT",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Marcus_Bent"
+ },
+ {
+  "name": "Marcus Edwards",
+  "letters": "MARCUS EDWARDS",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Marcus_Edwards"
+ },
+ {
+  "name": "Marcus Gayle",
+  "letters": "MARCUS GAYLE",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Jamaica",
+  "wikipedia": "https://en.wikipedia.org/wiki/Marcus_Gayle"
+ },
+ {
+  "name": "Marcus Rashford",
+  "letters": "MARCUS RASHFORD",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Marcus_Rashford"
+ },
+ {
+  "name": "Marian Pahars",
+  "letters": "MARIAN PAHARS",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "Latvia",
+  "wikipedia": "https://en.wikipedia.org/wiki/Marian_Pahars"
+ },
+ {
+  "name": "Mark Bright",
+  "letters": "MARK BRIGHT",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mark_Bright"
+ },
+ {
+  "name": "Mark Bunn",
+  "letters": "MARK BUNN",
+  "difficulty": "hard",
+  "position": "Goalkeeper",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mark_Bunn_(English_footballer)"
+ },
+ {
+  "name": "Mark Crossley",
+  "letters": "MARK CROSSLEY",
+  "difficulty": "easy",
+  "position": "Goalkeeper",
+  "nationality": "Wales",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mark_Crossley"
+ },
+ {
+  "name": "Mark Duffy",
+  "letters": "MARK DUFFY",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mark_Duffy_(footballer)"
+ },
+ {
+  "name": "Mark Hughes",
+  "letters": "MARK HUGHES",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Wales",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mark_Hughes"
+ },
+ {
+  "name": "Mark Lynch",
+  "letters": "MARK LYNCH",
+  "difficulty": "hard",
+  "position": "Defender",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mark_Lynch_(English_footballer)"
+ },
+ {
+  "name": "Mark Nicholls",
+  "letters": "MARK NICHOLLS",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mark_Nicholls_(footballer)"
+ },
+ {
+  "name": "Mark Noble",
+  "letters": "MARK NOBLE",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mark_Noble"
+ },
+ {
+  "name": "Mark Schwarzer",
+  "letters": "MARK SCHWARZER",
+  "difficulty": "easy",
+  "position": "Goalkeeper",
+  "nationality": "Australia",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mark_Schwarzer"
+ },
+ {
+  "name": "Mark Stein",
+  "letters": "MARK STEIN",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "South Africa",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mark_Stein_(footballer)"
+ },
+ {
+  "name": "Mark Viduka",
+  "letters": "MARK VIDUKA",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Australia",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mark_Viduka"
+ },
+ {
+  "name": "Marko Arnautovic",
+  "letters": "MARKO ARNAUTOVIC",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Austria",
+  "wikipedia": "https://en.wikipedia.org/wiki/Marko_Arnautovic"
+ },
+ {
+  "name": "Marko Marin",
+  "letters": "MARKO MARIN",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "Germany",
+  "wikipedia": "https://en.wikipedia.org/wiki/Marko_Marin"
+ },
+ {
+  "name": "Marouane Fellaini",
+  "letters": "MAROUANE FELLAINI",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "Belgium",
+  "wikipedia": "https://en.wikipedia.org/wiki/Marouane_Fellaini"
+ },
+ {
+  "name": "Martin Keown",
+  "letters": "MARTIN KEOWN",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Martin_Keown"
+ },
+ {
+  "name": "Martin Ødegaard",
+  "letters": "MARTIN ODEGAARD",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "Norway",
+  "wikipedia": "https://en.wikipedia.org/wiki/Martin_Ødegaard"
+ },
+ {
+  "name": "Mason Burstow",
+  "letters": "MASON BURSTOW",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mason_Burstow"
+ },
+ {
+  "name": "Mason Greenwood",
+  "letters": "MASON GREENWOOD",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mason_Greenwood"
+ },
+ {
+  "name": "Mason Mount",
+  "letters": "MASON MOUNT",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mason_Mount"
+ },
+ {
+  "name": "Matheus Cunha",
+  "letters": "MATHEUS CUNHA",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "Brazil",
+  "wikipedia": "https://en.wikipedia.org/wiki/Matheus_Cunha"
+ },
+ {
+  "name": "Matheus Nunes",
+  "letters": "MATHEUS NUNES",
+  "difficulty": "hard",
+  "position": "Defender",
+  "nationality": "Portugal",
+  "wikipedia": "https://en.wikipedia.org/wiki/Matheus_Nunes"
+ },
+ {
+  "name": "Matt Le Tissier",
+  "letters": "MATT LE TISSIER",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Matt_Le_Tissier"
+ },
+ {
+  "name": "Matt Macey",
+  "letters": "MATT MACEY",
+  "difficulty": "hard",
+  "position": "Goalkeeper",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Matt_Macey"
+ },
+ {
+  "name": "Matt Miazga",
+  "letters": "MATT MIAZGA",
+  "difficulty": "hard",
+  "position": "Defender",
+  "nationality": "United States",
+  "wikipedia": "https://en.wikipedia.org/wiki/Matt_Miazga"
+ },
+ {
+  "name": "Matteo Darmian",
+  "letters": "MATTEO DARMIAN",
+  "difficulty": "hard",
+  "position": "Defender",
+  "nationality": "Italy",
+  "wikipedia": "https://en.wikipedia.org/wiki/Matteo_Darmian"
+ },
+ {
+  "name": "Matthew Taylor",
+  "letters": "MATTHEW TAYLOR",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Matthew_Taylor_(footballer,_born_1981)"
+ },
+ {
+  "name": "Matthijs de Ligt",
+  "letters": "MATTHIJS DE LIGT",
+  "difficulty": "hard",
+  "position": "Defender",
+  "nationality": "Netherlands",
+  "wikipedia": "https://en.wikipedia.org/wiki/Matthijs_de_Ligt"
+ },
+ {
+  "name": "Mattéo Guendouzi",
+  "letters": "MATTEO GUENDOUZI",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "France",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mattéo_Guendouzi"
+ },
+ {
+  "name": "Mesca",
+  "letters": "MESCA",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "Guinea-Bissau",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mesca"
+ },
+ {
+  "name": "Mesut Özil",
+  "letters": "MESUT OZIL",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "Germany",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mesut_Özil"
+ },
+ {
+  "name": "Michael Ballack",
+  "letters": "MICHAEL BALLACK",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "Germany",
+  "wikipedia": "https://en.wikipedia.org/wiki/Michael_Ballack"
+ },
+ {
+  "name": "Michael Carrick",
+  "letters": "MICHAEL CARRICK",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Michael_Carrick"
+ },
+ {
+  "name": "Michael Craig",
+  "letters": "MICHAEL CRAIG",
+  "difficulty": "hard",
+  "position": "Defender",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Michael_Craig_(footballer,_born_2003)"
+ },
+ {
+  "name": "Michael Duberry",
+  "letters": "MICHAEL DUBERRY",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Michael_Duberry"
+ },
+ {
+  "name": "Michael Mancienne",
+  "letters": "MICHAEL MANCIENNE",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "Seychelles",
+  "wikipedia": "https://en.wikipedia.org/wiki/Michael_Mancienne"
+ },
+ {
+  "name": "Michael Owen",
+  "letters": "MICHAEL OWEN",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Michael_Owen"
+ },
+ {
+  "name": "Michail Antonio",
+  "letters": "MICHAIL ANTONIO",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Jamaica",
+  "wikipedia": "https://en.wikipedia.org/wiki/Michail_Antonio"
+ },
+ {
+  "name": "Mikael Forssell",
+  "letters": "MIKAEL FORSSELL",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "Finland",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mikael_Forssell"
+ },
+ {
+  "name": "Mike Milligan",
+  "letters": "MIKE MILLIGAN",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "Republic of Ireland",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mike_Milligan_(footballer)"
+ },
+ {
+  "name": "Mikel Arteta",
+  "letters": "MIKEL ARTETA",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "Spain",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mikel_Arteta"
+ },
+ {
+  "name": "Mikey Moore",
+  "letters": "MIKEY MOORE",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mikey_Moore"
+ },
+ {
+  "name": "Milan Baroš",
+  "letters": "MILAN BAROS",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "Czech Republic",
+  "wikipedia": "https://en.wikipedia.org/wiki/Milan_Baroš"
+ },
+ {
+  "name": "Milan Jovanović",
+  "letters": "MILAN JOVANOVIC",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "Serbia",
+  "wikipedia": "https://en.wikipedia.org/wiki/Milan_Jovanović_(footballer,_born_1981)"
+ },
+ {
+  "name": "Milan Lalkovič",
+  "letters": "MILAN LALKOVIC",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "Czechoslovakia",
+  "wikipedia": "https://en.wikipedia.org/wiki/Milan_Lalkovič"
+ },
+ {
+  "name": "Mohamed Salah",
+  "letters": "MOHAMED SALAH",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Egypt",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mohamed_Salah"
+ },
+ {
+  "name": "Morgan Gibbs-White",
+  "letters": "MORGAN GIBBS-WHITE",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Morgan_Gibbs-White"
+ },
+ {
+  "name": "Morten Gamst Pedersen",
+  "letters": "MORTEN GAMST PEDERSEN",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "Norway",
+  "wikipedia": "https://en.wikipedia.org/wiki/Morten_Gamst_Pedersen"
+ },
+ {
+  "name": "Moussa Sissoko",
+  "letters": "MOUSSA SISSOKO",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "France",
+  "wikipedia": "https://en.wikipedia.org/wiki/Moussa_Sissoko"
+ },
+ {
+  "name": "Muzzy Izzet",
+  "letters": "MUZZY IZZET",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "Turkey",
+  "wikipedia": "https://en.wikipedia.org/wiki/Muzzy_Izzet"
+ },
+ {
+  "name": "Mykhailo Mudryk",
+  "letters": "MYKHAILO MUDRYK",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "Ukraine",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mykhailo_Mudryk"
+ },
+ {
+  "name": "N'Golo Kanté",
+  "letters": "N'GOLO KANTE",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "France",
+  "wikipedia": "https://en.wikipedia.org/wiki/N'Golo_Kanté"
+ },
+ {
+  "name": "Nani",
+  "letters": "NANI",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Portugal",
+  "wikipedia": "https://en.wikipedia.org/wiki/Nani_(footballer)"
+ },
+ {
+  "name": "Nat Phillips",
+  "letters": "NAT PHILLIPS",
+  "difficulty": "hard",
+  "position": "Defender",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Nat_Phillips"
+ },
+ {
+  "name": "Nathan Baxter",
+  "letters": "NATHAN BAXTER",
+  "difficulty": "hard",
+  "position": "Goalkeeper",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Nathan_Baxter_(footballer)"
+ },
+ {
+  "name": "Nathan Bishop",
+  "letters": "NATHAN BISHOP",
+  "difficulty": "hard",
+  "position": "Goalkeeper",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Nathan_Bishop"
+ },
+ {
+  "name": "Neal Maupay",
+  "letters": "NEAL MAUPAY",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "France",
+  "wikipedia": "https://en.wikipedia.org/wiki/Neal_Maupay"
+ },
+ {
+  "name": "Neil Barrett",
+  "letters": "NEIL BARRETT",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Neil_Barrett_(footballer)"
+ },
+ {
+  "name": "Neil Ruddock",
+  "letters": "NEIL RUDDOCK",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Neil_Ruddock"
+ },
+ {
+  "name": "Nemanja Matić",
+  "letters": "NEMANJA MATIC",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "Serbia",
+  "wikipedia": "https://en.wikipedia.org/wiki/Nemanja_Matić"
+ },
+ {
+  "name": "Nemanja Vidić",
+  "letters": "NEMANJA VIDIC",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "Serbia",
+  "wikipedia": "https://en.wikipedia.org/wiki/Nemanja_Vidić"
+ },
+ {
+  "name": "Nery Castillo",
+  "letters": "NERY CASTILLO",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "Mexico",
+  "wikipedia": "https://en.wikipedia.org/wiki/Nery_Castillo"
+ },
+ {
+  "name": "Neville Southall",
+  "letters": "NEVILLE SOUTHALL",
+  "difficulty": "easy",
+  "position": "Goalkeeper",
+  "nationality": "Wales",
+  "wikipedia": "https://en.wikipedia.org/wiki/Neville_Southall"
+ },
+ {
+  "name": "Niall Quinn",
+  "letters": "NIALL QUINN",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Republic of Ireland",
+  "wikipedia": "https://en.wikipedia.org/wiki/Niall_Quinn"
+ },
+ {
+  "name": "Nick Barmby",
+  "letters": "NICK BARMBY",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Nick_Barmby"
+ },
+ {
+  "name": "Nick Fenton",
+  "letters": "NICK FENTON",
+  "difficulty": "hard",
+  "position": "Defender",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Nick_Fenton"
+ },
+ {
+  "name": "Nicklas Bendtner",
+  "letters": "NICKLAS BENDTNER",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "Denmark",
+  "wikipedia": "https://en.wikipedia.org/wiki/Nicklas_Bendtner"
+ },
+ {
+  "name": "Nicky Butt",
+  "letters": "NICKY BUTT",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Nicky_Butt"
+ },
+ {
+  "name": "Nico O'Reilly",
+  "letters": "NICO O'REILLY",
+  "difficulty": "hard",
+  "position": "Defender",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Nico_O'Reilly"
+ },
+ {
+  "name": "Nicolas Anelka",
+  "letters": "NICOLAS ANELKA",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "France",
+  "wikipedia": "https://en.wikipedia.org/wiki/Nicolas_Anelka"
+ },
+ {
+  "name": "Nigel de Jong",
+  "letters": "NIGEL DE JONG",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "Netherlands national team",
+  "wikipedia": "https://en.wikipedia.org/wiki/Nigel_de_Jong"
+ },
+ {
+  "name": "Nikica Jelavic",
+  "letters": "NIKICA JELAVIC",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "Croatia",
+  "wikipedia": "https://en.wikipedia.org/wiki/Nikica_Jelavic"
+ },
+ {
+  "name": "Noel Whelan",
+  "letters": "NOEL WHELAN",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Noel_Whelan"
+ },
+ {
+  "name": "Nolberto Solano",
+  "letters": "NOLBERTO SOLANO",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "Peru",
+  "wikipedia": "https://en.wikipedia.org/wiki/Nolberto_Solano"
+ },
+ {
+  "name": "Nolito",
+  "letters": "NOLITO",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "Spain",
+  "wikipedia": "https://en.wikipedia.org/wiki/Nolito"
+ },
+ {
+  "name": "Noussair Mazraoui",
+  "letters": "NOUSSAIR MAZRAOUI",
+  "difficulty": "hard",
+  "position": "Defender",
+  "nationality": "Morocco",
+  "wikipedia": "https://en.wikipedia.org/wiki/Noussair_Mazraoui"
+ },
+ {
+  "name": "Nuno Morais",
+  "letters": "NUNO MORAIS",
+  "difficulty": "hard",
+  "position": "Defender",
+  "nationality": "Portugal",
+  "wikipedia": "https://en.wikipedia.org/wiki/Nuno_Morais"
+ },
+ {
+  "name": "Nwankwo Kanu",
+  "letters": "NWANKWO KANU",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Nigeria",
+  "wikipedia": "https://en.wikipedia.org/wiki/Nwankwo_Kanu"
+ },
+ {
+  "name": "Ole Gunnar Solskjær",
+  "letters": "OLE GUNNAR SOLSKJAER",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Norway",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ole_Gunnar_Solskjær"
+ },
+ {
+  "name": "Olivier Giroud",
+  "letters": "OLIVIER GIROUD",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "France",
+  "wikipedia": "https://en.wikipedia.org/wiki/Olivier_Giroud"
+ },
+ {
+  "name": "Ollie Watkins",
+  "letters": "OLLIE WATKINS",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ollie_Watkins"
+ },
+ {
+  "name": "Omari Kellyman",
+  "letters": "OMARI KELLYMAN",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Omari_Kellyman"
+ },
+ {
+  "name": "Oscar",
+  "letters": "OSCAR",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "Brazil",
+  "wikipedia": "https://en.wikipedia.org/wiki/Oscar_(footballer,_born_1991)"
+ },
+ {
+  "name": "Owen Beck",
+  "letters": "OWEN BECK",
+  "difficulty": "hard",
+  "position": "Defender",
+  "nationality": "Wales",
+  "wikipedia": "https://en.wikipedia.org/wiki/Owen_Beck_(footballer)"
+ },
+ {
+  "name": "Paddy McNair",
+  "letters": "PADDY MCNAIR",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "Northern Ireland",
+  "wikipedia": "https://en.wikipedia.org/wiki/Paddy_McNair"
+ },
+ {
+  "name": "Paolo Di Canio",
+  "letters": "PAOLO DI CANIO",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "Italy",
+  "wikipedia": "https://en.wikipedia.org/wiki/Paolo_Di_Canio"
+ },
+ {
+  "name": "Papiss Cissé",
+  "letters": "PAPISS CISSE",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Senegal",
+  "wikipedia": "https://en.wikipedia.org/wiki/Papiss_Cissé"
+ },
+ {
+  "name": "Pascal Groß",
+  "letters": "PASCAL GROSS",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "Germany",
+  "wikipedia": "https://en.wikipedia.org/wiki/Pascal_Groß"
+ },
+ {
+  "name": "Patrice Evra",
+  "letters": "PATRICE EVRA",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "France",
+  "wikipedia": "https://en.wikipedia.org/wiki/Patrice_Evra"
+ },
+ {
+  "name": "Patrick Bamford",
+  "letters": "PATRICK BAMFORD",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Patrick_Bamford"
+ },
+ {
+  "name": "Patrick Vieira",
+  "letters": "PATRICK VIEIRA",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "France",
+  "wikipedia": "https://en.wikipedia.org/wiki/Patrick_Vieira"
+ },
+ {
+  "name": "Patrick van Aanholt",
+  "letters": "PATRICK VAN AANHOLT",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "Netherlands",
+  "wikipedia": "https://en.wikipedia.org/wiki/Patrick_van_Aanholt"
+ },
+ {
+  "name": "Patrik Berger",
+  "letters": "PATRIK BERGER",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "RCS",
+  "wikipedia": "https://en.wikipedia.org/wiki/Patrik_Berger"
+ },
+ {
+  "name": "Paul Allen",
+  "letters": "PAUL ALLEN",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Paul_Allen_(footballer)"
+ },
+ {
+  "name": "Paul Dickov",
+  "letters": "PAUL DICKOV",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Scotland",
+  "wikipedia": "https://en.wikipedia.org/wiki/Paul_Dickov"
+ },
+ {
+  "name": "Paul Ince",
+  "letters": "PAUL INCE",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Paul_Ince"
+ },
+ {
+  "name": "Paul Merson",
+  "letters": "PAUL MERSON",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Paul_Merson"
+ },
+ {
+  "name": "Paul Pogba",
+  "letters": "PAUL POGBA",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "France",
+  "wikipedia": "https://en.wikipedia.org/wiki/Paul_Pogba"
+ },
+ {
+  "name": "Paul Rideout",
+  "letters": "PAUL RIDEOUT",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Paul_Rideout"
+ },
+ {
+  "name": "Paul Scholes",
+  "letters": "PAUL SCHOLES",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Paul_Scholes"
+ },
+ {
+  "name": "Paulo Ferreira",
+  "letters": "PAULO FERREIRA",
+  "difficulty": "hard",
+  "position": "Defender",
+  "nationality": "Portugal",
+  "wikipedia": "https://en.wikipedia.org/wiki/Paulo_Ferreira"
+ },
+ {
+  "name": "Paulo Gazzaniga",
+  "letters": "PAULO GAZZANIGA",
+  "difficulty": "hard",
+  "position": "Goalkeeper",
+  "nationality": "Argentina",
+  "wikipedia": "https://en.wikipedia.org/wiki/Paulo_Gazzaniga"
+ },
+ {
+  "name": "Paulo Wanchope",
+  "letters": "PAULO WANCHOPE",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "Costa Rica",
+  "wikipedia": "https://en.wikipedia.org/wiki/Paulo_Wanchope"
+ },
+ {
+  "name": "Pedro",
+  "letters": "PEDRO",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Spain",
+  "wikipedia": "https://en.wikipedia.org/wiki/Pedro_(footballer,_born_1987)"
+ },
+ {
+  "name": "Pedro Neto",
+  "letters": "PEDRO NETO",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Portugal",
+  "wikipedia": "https://en.wikipedia.org/wiki/Pedro_Neto"
+ },
+ {
+  "name": "Pepe Reina",
+  "letters": "PEPE REINA",
+  "difficulty": "easy",
+  "position": "Goalkeeper",
+  "nationality": "Spain",
+  "wikipedia": "https://en.wikipedia.org/wiki/Pepe_Reina"
+ },
+ {
+  "name": "Peter Beagrie",
+  "letters": "PETER BEAGRIE",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Peter_Beagrie"
+ },
+ {
+  "name": "Peter Beardsley",
+  "letters": "PETER BEARDSLEY",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Peter_Beardsley"
+ },
+ {
+  "name": "Peter Billing",
+  "letters": "PETER BILLING",
+  "difficulty": "hard",
+  "position": "Defender",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Peter_Billing"
+ },
+ {
+  "name": "Peter Crouch",
+  "letters": "PETER CROUCH",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Peter_Crouch"
+ },
+ {
+  "name": "Peter Ndlovu",
+  "letters": "PETER NDLOVU",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Zimbabwe",
+  "wikipedia": "https://en.wikipedia.org/wiki/Peter_Ndlovu"
+ },
+ {
+  "name": "Peter Odemwingie",
+  "letters": "PETER ODEMWINGIE",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "Nigeria",
+  "wikipedia": "https://en.wikipedia.org/wiki/Peter_Odemwingie"
+ },
+ {
+  "name": "Peter Schmeichel",
+  "letters": "PETER SCHMEICHEL",
+  "difficulty": "easy",
+  "position": "Goalkeeper",
+  "nationality": "Denmark",
+  "wikipedia": "https://en.wikipedia.org/wiki/Peter_Schmeichel"
+ },
+ {
+  "name": "Petr Čech",
+  "letters": "PETR CECH",
+  "difficulty": "easy",
+  "position": "Goalkeeper",
+  "nationality": "Czech Republic",
+  "wikipedia": "https://en.wikipedia.org/wiki/Petr_Čech"
+ },
+ {
+  "name": "Phil Charnock",
+  "letters": "PHIL CHARNOCK",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Phil_Charnock"
+ },
+ {
+  "name": "Phil Foden",
+  "letters": "PHIL FODEN",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Phil_Foden"
+ },
+ {
+  "name": "Phil Jones",
+  "letters": "PHIL JONES",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Phil_Jones_(footballer,_born_1992)"
+ },
+ {
+  "name": "Philipp Degen",
+  "letters": "PHILIPP DEGEN",
+  "difficulty": "hard",
+  "position": "Defender",
+  "nationality": "Switzerland",
+  "wikipedia": "https://en.wikipedia.org/wiki/Philipp_Degen"
+ },
+ {
+  "name": "Philippe Coutinho",
+  "letters": "PHILIPPE COUTINHO",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "Brazil",
+  "wikipedia": "https://en.wikipedia.org/wiki/Philippe_Coutinho"
+ },
+ {
+  "name": "Pierluigi Gollini",
+  "letters": "PIERLUIGI GOLLINI",
+  "difficulty": "hard",
+  "position": "Goalkeeper",
+  "nationality": "Italy",
+  "wikipedia": "https://en.wikipedia.org/wiki/Pierluigi_Gollini"
+ },
+ {
+  "name": "Pierre-Emerick Aubameyang",
+  "letters": "PIERRE-EMERICK AUBAMEYANG",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Gabon",
+  "wikipedia": "https://en.wikipedia.org/wiki/Pierre-Emerick_Aubameyang"
+ },
+ {
+  "name": "Rafael van der Vaart",
+  "letters": "RAFAEL VAN DER VAART",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "Netherlands",
+  "wikipedia": "https://en.wikipedia.org/wiki/Rafael_van_der_Vaart"
+ },
+ {
+  "name": "Raheem Sterling",
+  "letters": "RAHEEM STERLING",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Raheem_Sterling"
+ },
+ {
+  "name": "Rayan Aït-Nouri",
+  "letters": "RAYAN AIT-NOURI",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "Algeria",
+  "wikipedia": "https://en.wikipedia.org/wiki/Rayan_Aït-Nouri"
+ },
+ {
+  "name": "Rayan Cherki",
+  "letters": "RAYAN CHERKI",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "France",
+  "wikipedia": "https://en.wikipedia.org/wiki/Rayan_Cherki"
+ },
+ {
+  "name": "Raúl Jiménez",
+  "letters": "RAUL JIMENEZ",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Mexico",
+  "wikipedia": "https://en.wikipedia.org/wiki/Raúl_Jiménez"
+ },
+ {
+  "name": "Reece James",
+  "letters": "REECE JAMES",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Reece_James"
+ },
+ {
+  "name": "Regan Poole",
+  "letters": "REGAN POOLE",
+  "difficulty": "hard",
+  "position": "Defender",
+  "nationality": "Wales",
+  "wikipedia": "https://en.wikipedia.org/wiki/Regan_Poole"
+ },
+ {
+  "name": "Reiss Nelson",
+  "letters": "REISS NELSON",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Reiss_Nelson"
+ },
+ {
+  "name": "Ricardo Carvalho",
+  "letters": "RICARDO CARVALHO",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "Portugal",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ricardo_Carvalho"
+ },
+ {
+  "name": "Richard Dunne",
+  "letters": "RICHARD DUNNE",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "Republic of Ireland",
+  "wikipedia": "https://en.wikipedia.org/wiki/Richard_Dunne"
+ },
+ {
+  "name": "Richarlison",
+  "letters": "RICHARLISON",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Brazil",
+  "wikipedia": "https://en.wikipedia.org/wiki/Richarlison"
+ },
+ {
+  "name": "Rick Holden",
+  "letters": "RICK HOLDEN",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Rick_Holden"
+ },
+ {
+  "name": "Rickie Lambert",
+  "letters": "RICKIE LAMBERT",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Rickie_Lambert"
+ },
+ {
+  "name": "Rio Ferdinand",
+  "letters": "RIO FERDINAND",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Rio_Ferdinand"
+ },
+ {
+  "name": "Ritchie Jones",
+  "letters": "RITCHIE JONES",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ritchie_Jones"
+ },
+ {
+  "name": "Riyad Mahrez",
+  "letters": "RIYAD MAHREZ",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Algeria",
+  "wikipedia": "https://en.wikipedia.org/wiki/Riyad_Mahrez"
+ },
+ {
+  "name": "Rob Lee",
+  "letters": "ROB LEE",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Rob_Lee"
+ },
+ {
+  "name": "Robbie Earle",
+  "letters": "ROBBIE EARLE",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "Jamaica",
+  "wikipedia": "https://en.wikipedia.org/wiki/Robbie_Earle"
+ },
+ {
+  "name": "Robbie Fowler",
+  "letters": "ROBBIE FOWLER",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Robbie_Fowler"
+ },
+ {
+  "name": "Robbie Keane",
+  "letters": "ROBBIE KEANE",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Republic of Ireland",
+  "wikipedia": "https://en.wikipedia.org/wiki/Robbie_Keane"
+ },
+ {
+  "name": "Robert Pires",
+  "letters": "ROBERT PIRES",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "France",
+  "wikipedia": "https://en.wikipedia.org/wiki/Robert_Pires"
+ },
+ {
+  "name": "Roberto Firmino",
+  "letters": "ROBERTO FIRMINO",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "Brazil",
+  "wikipedia": "https://en.wikipedia.org/wiki/Roberto_Firmino"
+ },
+ {
+  "name": "Robin van Persie",
+  "letters": "ROBIN VAN PERSIE",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Netherlands",
+  "wikipedia": "https://en.wikipedia.org/wiki/Robin_van_Persie"
+ },
+ {
+  "name": "Rod Wallace",
+  "letters": "ROD WALLACE",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Rod_Wallace"
+ },
+ {
+  "name": "Romelu Lukaku",
+  "letters": "ROMELU LUKAKU",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Belgium",
+  "wikipedia": "https://en.wikipedia.org/wiki/Romelu_Lukaku"
+ },
+ {
+  "name": "Ross Barkley",
+  "letters": "ROSS BARKLEY",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ross_Barkley"
+ },
+ {
+  "name": "Roy Keane",
+  "letters": "ROY KEANE",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "Republic of Ireland",
+  "wikipedia": "https://en.wikipedia.org/wiki/Roy_Keane"
+ },
+ {
+  "name": "Ruben Loftus-Cheek",
+  "letters": "RUBEN LOFTUS-CHEEK",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ruben_Loftus-Cheek"
+ },
+ {
+  "name": "Ruel Fox",
+  "letters": "RUEL FOX",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "Montserrat",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ruel_Fox"
+ },
+ {
+  "name": "Ruud van Nistelrooy",
+  "letters": "RUUD VAN NISTELROOY",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Netherlands",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ruud_van_Nistelrooy"
+ },
+ {
+  "name": "Ryan Giggs",
+  "letters": "RYAN GIGGS",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "Wales",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ryan_Giggs"
+ },
+ {
+  "name": "Ryan McLaughlin",
+  "letters": "RYAN MCLAUGHLIN",
+  "difficulty": "hard",
+  "position": "Defender",
+  "nationality": "Northern Ireland",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ryan_McLaughlin"
+ },
+ {
+  "name": "Ryan Sessegnon",
+  "letters": "RYAN SESSEGNON",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ryan_Sessegnon"
+ },
+ {
+  "name": "Rúben Dias",
+  "letters": "RUBEN DIAS",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "Portugal",
+  "wikipedia": "https://en.wikipedia.org/wiki/Rúben_Dias"
+ },
+ {
+  "name": "Sadio Mané",
+  "letters": "SADIO MANE",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Senegal",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sadio_Mané"
+ },
+ {
+  "name": "Salif Diao",
+  "letters": "SALIF DIAO",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "Senegal",
+  "wikipedia": "https://en.wikipedia.org/wiki/Salif_Diao"
+ },
+ {
+  "name": "Salomon Kalou",
+  "letters": "SALOMON KALOU",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "Ivory Coast",
+  "wikipedia": "https://en.wikipedia.org/wiki/Salomon_Kalou"
+ },
+ {
+  "name": "Salomón Rondón",
+  "letters": "SALOMON RONDON",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Venezuela",
+  "wikipedia": "https://en.wikipedia.org/wiki/Salomón_Rondón"
+ },
+ {
+  "name": "Sam Parkin",
+  "letters": "SAM PARKIN",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sam_Parkin"
+ },
+ {
+  "name": "Samir Nasri",
+  "letters": "SAMIR NASRI",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "France",
+  "wikipedia": "https://en.wikipedia.org/wiki/Samir_Nasri"
+ },
+ {
+  "name": "Samuel Eto'o",
+  "letters": "SAMUEL ETO'O",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "Cameroon",
+  "wikipedia": "https://en.wikipedia.org/wiki/Samuel_Eto'o"
+ },
+ {
+  "name": "Sandro",
+  "letters": "SANDRO",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "Brazil",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sandro_(footballer,_born_1989)"
+ },
+ {
+  "name": "Sandro Ramírez",
+  "letters": "SANDRO RAMIREZ",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "Spain",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sandro_Ramírez"
+ },
+ {
+  "name": "Santi Cazorla",
+  "letters": "SANTI CAZORLA",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "Spain",
+  "wikipedia": "https://en.wikipedia.org/wiki/Santi_Cazorla"
+ },
+ {
+  "name": "Savo Milosevic",
+  "letters": "SAVO MILOSEVIC",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "Serbia",
+  "wikipedia": "https://en.wikipedia.org/wiki/Savo_Milosevic"
+ },
+ {
+  "name": "Saúl",
+  "letters": "SAUL",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "Spain",
+  "wikipedia": "https://en.wikipedia.org/wiki/Saúl_(footballer,_born_1994)"
+ },
+ {
+  "name": "Scott Carson",
+  "letters": "SCOTT CARSON",
+  "difficulty": "easy",
+  "position": "Goalkeeper",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Scott_Carson"
+ },
+ {
+  "name": "Scott McTominay",
+  "letters": "SCOTT MCTOMINAY",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "Scotland",
+  "wikipedia": "https://en.wikipedia.org/wiki/Scott_McTominay"
+ },
+ {
+  "name": "Scott Minto",
+  "letters": "SCOTT MINTO",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Scott_Minto"
+ },
+ {
+  "name": "Scott Parker",
+  "letters": "SCOTT PARKER",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Scott_Parker"
+ },
+ {
+  "name": "Sean Davis",
+  "letters": "SEAN DAVIS",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sean_Davis_(footballer,_born_1979)"
+ },
+ {
+  "name": "Sean Goss",
+  "letters": "SEAN GOSS",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "Germany",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sean_Goss"
+ },
+ {
+  "name": "Semi Ajayi",
+  "letters": "SEMI AJAYI",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "Nigeria",
+  "wikipedia": "https://en.wikipedia.org/wiki/Semi_Ajayi"
+ },
+ {
+  "name": "Senne Lammens",
+  "letters": "SENNE LAMMENS",
+  "difficulty": "hard",
+  "position": "Goalkeeper",
+  "nationality": "Belgium",
+  "wikipedia": "https://en.wikipedia.org/wiki/Senne_Lammens"
+ },
+ {
+  "name": "Sergi Canós",
+  "letters": "SERGI CANOS",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Spain",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sergi_Canós"
+ },
+ {
+  "name": "Sergio Agüero",
+  "letters": "SERGIO AGUERO",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Argentina",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sergio_Agüero"
+ },
+ {
+  "name": "Shane Long",
+  "letters": "SHANE LONG",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Republic of Ireland",
+  "wikipedia": "https://en.wikipedia.org/wiki/Shane_Long"
+ },
+ {
+  "name": "Shaun Cummings",
+  "letters": "SHAUN CUMMINGS",
+  "difficulty": "hard",
+  "position": "Defender",
+  "nationality": "Jamaica",
+  "wikipedia": "https://en.wikipedia.org/wiki/Shaun_Cummings"
+ },
+ {
+  "name": "Shaun Wright-Phillips",
+  "letters": "SHAUN WRIGHT-PHILLIPS",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Shaun_Wright-Phillips"
+ },
+ {
+  "name": "Shay Given",
+  "letters": "SHAY GIVEN",
+  "difficulty": "easy",
+  "position": "Goalkeeper",
+  "nationality": "Republic of Ireland",
+  "wikipedia": "https://en.wikipedia.org/wiki/Shay_Given"
+ },
+ {
+  "name": "Shola Ameobi",
+  "letters": "SHOLA AMEOBI",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Nigeria",
+  "wikipedia": "https://en.wikipedia.org/wiki/Shola_Ameobi"
+ },
+ {
+  "name": "Son Heung-min",
+  "letters": "SON HEUNG-MIN",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "South Korea",
+  "wikipedia": "https://en.wikipedia.org/wiki/Son_Heung-min"
+ },
+ {
+  "name": "Souza",
+  "letters": "SOUZA",
+  "difficulty": "hard",
+  "position": "Defender",
+  "nationality": "Brazil",
+  "wikipedia": "https://en.wikipedia.org/wiki/Souza_(footballer,_born_2006)"
+ },
+ {
+  "name": "Stan Collymore",
+  "letters": "STAN COLLYMORE",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Stan_Collymore"
+ },
+ {
+  "name": "Steed Malbranque",
+  "letters": "STEED MALBRANQUE",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "France",
+  "wikipedia": "https://en.wikipedia.org/wiki/Steed_Malbranque"
+ },
+ {
+  "name": "Stefan Ortega",
+  "letters": "STEFAN ORTEGA",
+  "difficulty": "hard",
+  "position": "Goalkeeper",
+  "nationality": "Germany",
+  "wikipedia": "https://en.wikipedia.org/wiki/Stefan_Ortega"
+ },
+ {
+  "name": "Steffen Iversen",
+  "letters": "STEFFEN IVERSEN",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "Norway",
+  "wikipedia": "https://en.wikipedia.org/wiki/Steffen_Iversen"
+ },
+ {
+  "name": "Stephen Hughes",
+  "letters": "STEPHEN HUGHES",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Stephen_Hughes_(footballer,_born_1976)"
+ },
+ {
+  "name": "Stephy Mavididi",
+  "letters": "STEPHY MAVIDIDI",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Stephy_Mavididi"
+ },
+ {
+  "name": "Steve Livingstone",
+  "letters": "STEVE LIVINGSTONE",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Steve_Livingstone"
+ },
+ {
+  "name": "Steve McManaman",
+  "letters": "STEVE MCMANAMAN",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Steve_McManaman"
+ },
+ {
+  "name": "Steve Sidwell",
+  "letters": "STEVE SIDWELL",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Steve_Sidwell"
+ },
+ {
+  "name": "Steven Bergwijn",
+  "letters": "STEVEN BERGWIJN",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "Netherlands",
+  "wikipedia": "https://en.wikipedia.org/wiki/Steven_Bergwijn"
+ },
+ {
+  "name": "Steven Caulker",
+  "letters": "STEVEN CAULKER",
+  "difficulty": "hard",
+  "position": "Defender",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Steven_Caulker"
+ },
+ {
+  "name": "Steven Fletcher",
+  "letters": "STEVEN FLETCHER",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Scotland",
+  "wikipedia": "https://en.wikipedia.org/wiki/Steven_Fletcher_(footballer)"
+ },
+ {
+  "name": "Steven Gerrard",
+  "letters": "STEVEN GERRARD",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Steven_Gerrard"
+ },
+ {
+  "name": "Steven Pienaar",
+  "letters": "STEVEN PIENAAR",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "South Africa",
+  "wikipedia": "https://en.wikipedia.org/wiki/Steven_Pienaar"
+ },
+ {
+  "name": "Steven Schumacher",
+  "letters": "STEVEN SCHUMACHER",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Steven_Schumacher"
+ },
+ {
+  "name": "Stewart Downing",
+  "letters": "STEWART DOWNING",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Stewart_Downing"
+ },
+ {
+  "name": "Stuart Pearce",
+  "letters": "STUART PEARCE",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Stuart_Pearce"
+ },
+ {
+  "name": "Sylvain Wiltord",
+  "letters": "SYLVAIN WILTORD",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "France",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sylvain_Wiltord"
+ },
+ {
+  "name": "Tahith Chong",
+  "letters": "TAHITH CHONG",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "Curaçao",
+  "wikipedia": "https://en.wikipedia.org/wiki/Tahith_Chong"
+ },
+ {
+  "name": "Tammy Abraham",
+  "letters": "TAMMY ABRAHAM",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Tammy_Abraham"
+ },
+ {
+  "name": "Teddy Sheringham",
+  "letters": "TEDDY SHERINGHAM",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Teddy_Sheringham"
+ },
+ {
+  "name": "Theo Walcott",
+  "letters": "THEO WALCOTT",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Theo_Walcott"
+ },
+ {
+  "name": "Thierno Barry",
+  "letters": "THIERNO BARRY",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "France",
+  "wikipedia": "https://en.wikipedia.org/wiki/Thierno_Barry_(footballer,_born_2002)"
+ },
+ {
+  "name": "Thierry Henry",
+  "letters": "THIERRY HENRY",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "France",
+  "wikipedia": "https://en.wikipedia.org/wiki/Thierry_Henry"
+ },
+ {
+  "name": "Thomas Gravesen",
+  "letters": "THOMAS GRAVESEN",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "Denmark",
+  "wikipedia": "https://en.wikipedia.org/wiki/Thomas_Gravesen"
+ },
+ {
+  "name": "Thomas Hitzlsperger",
+  "letters": "THOMAS HITZLSPERGER",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "Germany",
+  "wikipedia": "https://en.wikipedia.org/wiki/Thomas_Hitzlsperger"
+ },
+ {
+  "name": "Tiago Ilori",
+  "letters": "TIAGO ILORI",
+  "difficulty": "hard",
+  "position": "Defender",
+  "nationality": "Portugal",
+  "wikipedia": "https://en.wikipedia.org/wiki/Tiago_Ilori"
+ },
+ {
+  "name": "Tim Cahill",
+  "letters": "TIM CAHILL",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "Australia",
+  "wikipedia": "https://en.wikipedia.org/wiki/Tim_Cahill"
+ },
+ {
+  "name": "Tim Flowers",
+  "letters": "TIM FLOWERS",
+  "difficulty": "easy",
+  "position": "Goalkeeper",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Tim_Flowers"
+ },
+ {
+  "name": "Tim Howard",
+  "letters": "TIM HOWARD",
+  "difficulty": "easy",
+  "position": "Goalkeeper",
+  "nationality": "U.S.",
+  "wikipedia": "https://en.wikipedia.org/wiki/Tim_Howard"
+ },
+ {
+  "name": "Tim Sherwood",
+  "letters": "TIM SHERWOOD",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Tim_Sherwood"
+ },
+ {
+  "name": "Timothy Fosu-Mensah",
+  "letters": "TIMOTHY FOSU-MENSAH",
+  "difficulty": "hard",
+  "position": "Defender",
+  "nationality": "Netherlands",
+  "wikipedia": "https://en.wikipedia.org/wiki/Timothy_Fosu-Mensah"
+ },
+ {
+  "name": "Tino Anjorin",
+  "letters": "TINO ANJORIN",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Tino_Anjorin"
+ },
+ {
+  "name": "Tom Huddlestone",
+  "letters": "TOM HUDDLESTONE",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Tom_Huddlestone"
+ },
+ {
+  "name": "Tomas Danilevičius",
+  "letters": "TOMAS DANILEVICIUS",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "Lithuania",
+  "wikipedia": "https://en.wikipedia.org/wiki/Tomas_Danilevičius"
+ },
+ {
+  "name": "Tomasz Radzinski",
+  "letters": "TOMASZ RADZINSKI",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "Poland",
+  "wikipedia": "https://en.wikipedia.org/wiki/Tomasz_Radzinski"
+ },
+ {
+  "name": "Tommy Doyle",
+  "letters": "TOMMY DOYLE",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Tommy_Doyle_(English_footballer)"
+ },
+ {
+  "name": "Tomáš Kalas",
+  "letters": "TOMAS KALAS",
+  "difficulty": "hard",
+  "position": "Defender",
+  "nationality": "Czech Republic",
+  "wikipedia": "https://en.wikipedia.org/wiki/Tomáš_Kalas"
+ },
+ {
+  "name": "Tomáš Souček",
+  "letters": "TOMAS SOUCEK",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "Czech Republic",
+  "wikipedia": "https://en.wikipedia.org/wiki/Tomáš_Souček"
+ },
+ {
+  "name": "Tony Adams",
+  "letters": "TONY ADAMS",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Tony_Adams"
+ },
+ {
+  "name": "Tony Cottee",
+  "letters": "TONY COTTEE",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Tony_Cottee"
+ },
+ {
+  "name": "Tony Dorigo",
+  "letters": "TONY DORIGO",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Tony_Dorigo"
+ },
+ {
+  "name": "Tore Andre Flo",
+  "letters": "TORE ANDRE FLO",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "Norway",
+  "wikipedia": "https://en.wikipedia.org/wiki/Tore_Andre_Flo"
+ },
+ {
+  "name": "Tosin Adarabioyo",
+  "letters": "TOSIN ADARABIOYO",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Tosin_Adarabioyo"
+ },
+ {
+  "name": "Trent Alexander-Arnold",
+  "letters": "TRENT ALEXANDER-ARNOLD",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Trent_Alexander-Arnold"
+ },
+ {
+  "name": "Trevor Francis",
+  "letters": "TREVOR FRANCIS",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Trevor_Francis"
+ },
+ {
+  "name": "Trevor Sinclair",
+  "letters": "TREVOR SINCLAIR",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Trevor_Sinclair"
+ },
+ {
+  "name": "Troy Deeney",
+  "letters": "TROY DEENEY",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Troy_Deeney"
+ },
+ {
+  "name": "Tyler Blackett",
+  "letters": "TYLER BLACKETT",
+  "difficulty": "hard",
+  "position": "Defender",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Tyler_Blackett"
+ },
+ {
+  "name": "Tyrell Malacia",
+  "letters": "TYRELL MALACIA",
+  "difficulty": "hard",
+  "position": "Defender",
+  "nationality": "Netherlands",
+  "wikipedia": "https://en.wikipedia.org/wiki/Tyrell_Malacia"
+ },
+ {
+  "name": "Uwe Rösler",
+  "letters": "UWE ROSLER",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "East Germany",
+  "wikipedia": "https://en.wikipedia.org/wiki/Uwe_Rösler"
+ },
+ {
+  "name": "Victor Lindelöf",
+  "letters": "VICTOR LINDELOF",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "Sweden",
+  "wikipedia": "https://en.wikipedia.org/wiki/Victor_Lindelöf"
+ },
+ {
+  "name": "Vincent Kompany",
+  "letters": "VINCENT KOMPANY",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "Belgium",
+  "wikipedia": "https://en.wikipedia.org/wiki/Vincent_Kompany"
+ },
+ {
+  "name": "Virgil van Dijk",
+  "letters": "VIRGIL VAN DIJK",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "Netherlands",
+  "wikipedia": "https://en.wikipedia.org/wiki/Virgil_van_Dijk"
+ },
+ {
+  "name": "Wayne Rooney",
+  "letters": "WAYNE ROONEY",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Wayne_Rooney"
+ },
+ {
+  "name": "Wayne Routledge",
+  "letters": "WAYNE ROUTLEDGE",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Wayne_Routledge"
+ },
+ {
+  "name": "Wes Brown",
+  "letters": "WES BROWN",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Wes_Brown"
+ },
+ {
+  "name": "Wilfried Bony",
+  "letters": "WILFRIED BONY",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "Ivory Coast",
+  "wikipedia": "https://en.wikipedia.org/wiki/Wilfried_Bony"
+ },
+ {
+  "name": "Wilfried Zaha",
+  "letters": "WILFRIED ZAHA",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Wilfried_Zaha"
+ },
+ {
+  "name": "Will Fish",
+  "letters": "WILL FISH",
+  "difficulty": "hard",
+  "position": "Defender",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Will_Fish"
+ },
+ {
+  "name": "William Gallas",
+  "letters": "WILLIAM GALLAS",
+  "difficulty": "easy",
+  "position": "Defender",
+  "nationality": "France",
+  "wikipedia": "https://en.wikipedia.org/wiki/William_Gallas"
+ },
+ {
+  "name": "Willian",
+  "letters": "WILLIAN",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "Brazil",
+  "wikipedia": "https://en.wikipedia.org/wiki/Willian_(footballer,_born_1988)"
+ },
+ {
+  "name": "Willo Flood",
+  "letters": "WILLO FLOOD",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "Ireland",
+  "wikipedia": "https://en.wikipedia.org/wiki/Willo_Flood"
+ },
+ {
+  "name": "Xabi Alonso",
+  "letters": "XABI ALONSO",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "Basque Country",
+  "wikipedia": "https://en.wikipedia.org/wiki/Xabi_Alonso"
+ },
+ {
+  "name": "Xherdan Shaqiri",
+  "letters": "XHERDAN SHAQIRI",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "Switzerland",
+  "wikipedia": "https://en.wikipedia.org/wiki/Xherdan_Shaqiri"
+ },
+ {
+  "name": "Yakubu",
+  "letters": "YAKUBU",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "Nigeria",
+  "wikipedia": "https://en.wikipedia.org/wiki/Yakubu_(footballer)"
+ },
+ {
+  "name": "Yannick Bolasie",
+  "letters": "YANNICK BOLASIE",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "DR Congo",
+  "wikipedia": "https://en.wikipedia.org/wiki/Yannick_Bolasie"
+ },
+ {
+  "name": "Yaya Touré",
+  "letters": "YAYA TOURE",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "Ivory Coast",
+  "wikipedia": "https://en.wikipedia.org/wiki/Yaya_Touré"
+ },
+ {
+  "name": "Yerry Mina",
+  "letters": "YERRY MINA",
+  "difficulty": "hard",
+  "position": "Defender",
+  "nationality": "Colombia",
+  "wikipedia": "https://en.wikipedia.org/wiki/Yerry_Mina"
+ },
+ {
+  "name": "Yoane Wissa",
+  "letters": "YOANE WISSA",
+  "difficulty": "easy",
+  "position": "Forward",
+  "nationality": "DR Congo",
+  "wikipedia": "https://en.wikipedia.org/wiki/Yoane_Wissa"
+ },
+ {
+  "name": "Yossi Benayoun",
+  "letters": "YOSSI BENAYOUN",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "Israel",
+  "wikipedia": "https://en.wikipedia.org/wiki/Yossi_Benayoun"
+ },
+ {
+  "name": "Youssef Chermiti",
+  "letters": "YOUSSEF CHERMITI",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "Portugal",
+  "wikipedia": "https://en.wikipedia.org/wiki/Youssef_Chermiti"
+ },
+ {
+  "name": "Zak Dearnley",
+  "letters": "ZAK DEARNLEY",
+  "difficulty": "hard",
+  "position": "Forward",
+  "nationality": "England",
+  "wikipedia": "https://en.wikipedia.org/wiki/Zak_Dearnley"
+ },
+ {
+  "name": "Álvaro Arbeloa",
+  "letters": "ALVARO ARBELOA",
+  "difficulty": "hard",
+  "position": "Defender",
+  "nationality": "Spain",
+  "wikipedia": "https://en.wikipedia.org/wiki/Álvaro_Arbeloa"
+ },
+ {
+  "name": "Édouard Mendy",
+  "letters": "EDOUARD MENDY",
+  "difficulty": "hard",
+  "position": "Goalkeeper",
+  "nationality": "Senegal",
+  "wikipedia": "https://en.wikipedia.org/wiki/Édouard_Mendy"
+ },
+ {
+  "name": "Øyvind Leonhardsen",
+  "letters": "OYVIND LEONHARDSEN",
+  "difficulty": "hard",
+  "position": "Midfielder",
+  "nationality": "Norway",
+  "wikipedia": "https://en.wikipedia.org/wiki/Øyvind_Leonhardsen"
+ },
+ {
+  "name": "İlkay Gündoğan",
+  "letters": "ILKAY GUNDOGAN",
+  "difficulty": "easy",
+  "position": "Midfielder",
+  "nationality": "Germany",
+  "wikipedia": "https://en.wikipedia.org/wiki/İlkay_Gündoğan"
+ }
+]
